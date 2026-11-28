@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-03",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-03-10:45-0",
+   "time": "10:45",
+   "at": "2026-12-03T10:45:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)RatingDogPMI（購買担当者景気指数） 11月 [RatingDogコンポジットPMI（購買担当者指数）]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-CCPMI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "52.0",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+7.8pips"
+  },
+  {
+   "id": "2026-12-03-10:45-1",
+   "time": "10:45",
+   "at": "2026-12-03T10:45:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)RatingDogPMI（購買担当者景気指数） 11月 [RatingDogサービス業PMI]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-CCPMI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "50.8",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+7.8pips"
+  },
+  {
+   "id": "2026-12-03-22:30-2",
+   "time": "22:30",
+   "at": "2026-12-03T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)新規失業保険申請件数 11/15 - 11/21 [継続受給者数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IC",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "169.7万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips"
+  },
+  {
+   "id": "2026-12-03-22:30-3",
+   "time": "22:30",
+   "at": "2026-12-03T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)新規失業保険申請件数 11/22 - 11/28",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IC",
+   "values": [
+    {
+     "forecast": "19.2万件",
+     "previous": "18.9万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": ""
+  },
+  {
+   "id": "2026-12-03-23:45-4",
+   "time": "23:45",
+   "at": "2026-12-03T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・確報値） 11月 [非製造業PMI・確報値]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIR",
+   "values": [
+    {
+     "forecast": "54.7",
+     "previous": "54.7",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.3pips"
+  },
+  {
+   "id": "2026-12-03-23:45-5",
+   "time": "23:45",
+   "at": "2026-12-03T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・確報値） 11月 [コンポジットPMI・確報値]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIR",
+   "values": [
+    {
+     "forecast": "54.6",
+     "previous": "54.6",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.3pips"
+  },
+  {
+   "id": "2026-12-03-24:00-6",
+   "time": "24:00",
+   "at": "2026-12-04T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)ISM非製造業景気指数 11月",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-NMI",
+   "values": [
+    {
+     "forecast": "54.6",
+     "previous": "54.5",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+9.8pips"
+  },
+  {
+   "id": "2026-12-03-24:00-7",
+   "time": "24:00",
+   "at": "2026-12-04T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)製造業新規受注 10月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-MNO",
+   "values": [
+    {
+     "forecast": "0.4%",
+     "previous": "1.8%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+20.0pips"
+  },
+  {
+   "id": "2026-12-03-24:00-8",
+   "time": "24:00",
+   "at": "2026-12-04T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)耐久財受注（確報値） 10月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-DGOF",
+   "values": [
+    {
+     "forecast": "0.2%",
+     "previous": "0.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+20.0pips"
+  },
+  {
+   "id": "2026-12-03-24:00-9",
+   "time": "24:00",
+   "at": "2026-12-04T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)耐久財受注（確報値） 10月 [輸送除くコア・前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-DGOF",
+   "values": [
+    {
+     "forecast": "0.5%",
+     "previous": "0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+20.0pips"
+  }
+ ]
+}
