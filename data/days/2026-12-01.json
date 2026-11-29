@@ -1,8 +1,11 @@
 {
  "date": "2026-12-01",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261201.html",
+ "fetched": "2026-11-29T15:44:17.518Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "12月・月初め(本日12月1日が月初めでの最初の営業日)",
+  "エヌビディアのフアンCEOが下院3委員会の非公開聴取に出席(時間未定)"
  ],
  "events": [
   {
@@ -11,160 +14,520 @@
    "at": "2026-12-01T08:30:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)雇用統計 10月 [完全失業率]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)失業率",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-UER",
+   "bg": null,
    "values": [
     {
-     "forecast": "2.5%",
-     "previous": "2.4%",
-     "actual": ""
+     "forecast": "2.4%",
+     "previous": "2.4%"
+    }
+   ],
+   "children": [
+    {
+     "title": "有効求人倍率",
+     "forecast": "1.19",
+     "previous": "1.19"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "2026-12-01-09:30-1",
+   "time": "09:30",
+   "at": "2026-12-01T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)住宅建設許可件数",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-3.6%",
+     "previous": "+5.1%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.7pips"
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/cat387/"
+    }
+   ],
+   "prevMove": "-1.2pips",
+   "mkCode": "AU-BP"
   },
   {
-   "id": "2026-12-01-10:45-1",
+   "id": "2026-12-01-09:30-2",
+   "time": "09:30",
+   "at": "2026-12-01T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)第3四半期経常収支",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-250億",
+     "previous": "-272億"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/cat556/"
+    }
+   ],
+   "prevMove": "-0.7pips",
+   "mkCode": "AU-BOP"
+  },
+  {
+   "id": "2026-12-01-10:45-3",
    "time": "10:45",
    "at": "2026-12-01T10:45:00+09:00",
    "country": "中",
    "currency": "CNY",
-   "title": "中)RatingDog製造業PMI（購買担当者景気指数） 11月 [RatingDog製造業PMI]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "中国",
+   "title": "中)RatingDog(旧財新)製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-CHPMI",
+   "bg": null,
    "values": [
     {
-     "forecast": "51.8",
-     "previous": "52.0",
-     "actual": ""
+     "forecast": "51.5",
+     "previous": "52.0"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+2.3pips"
+   "prevMove": "+2.3pips",
+   "mkCode": "CN-CHPMI"
   },
   {
-   "id": "2026-12-01-19:00-2",
+   "id": "2026-12-01-16:00-4",
+   "time": "16:00",
+   "at": "2026-12-01T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)ネーションワイド住宅価格",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-0.2%",
+     "previous": "±0.0%"
+    },
+    {
+     "forecast": "+0.1%",
+     "previous": "+0.5%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-12-01-16:30-5",
+   "time": "16:30",
+   "at": "2026-12-01T16:30:00+09:00",
+   "country": "ス",
+   "currency": null,
+   "flag": "スイス",
+   "title": "ス)小売売上高",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+1.6%"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-01-17:15-6",
+   "time": "17:15",
+   "at": "2026-12-01T17:15:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)ブロックRBA総裁の発言",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/rba_3/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-01-17:30-7",
+   "time": "17:30",
+   "at": "2026-12-01T17:30:00+09:00",
+   "country": "ス",
+   "currency": null,
+   "flag": "スイス",
+   "title": "ス)製造業PMI",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "56.3",
+     "previous": "56.7"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-01-17:50-8",
+   "time": "17:50",
+   "at": "2026-12-01T17:50:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "47.9",
+     "previous": "47.9"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-01-17:55-9",
+   "time": "17:55",
+   "at": "2026-12-01T17:55:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "55.0",
+     "previous": "55.0"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-2.0pips",
+   "mkCode": "DE-PMIF"
+  },
+  {
+   "id": "2026-12-01-17:55-10",
+   "time": "17:55",
+   "at": "2026-12-01T17:55:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)ピルMPC理事の発言",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-01-18:00-11",
+   "time": "18:00",
+   "at": "2026-12-01T18:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ圏",
+   "title": "欧)製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "52.9",
+     "previous": "52.9"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-2.5pips",
+   "mkCode": "EU-PMIF"
+  },
+  {
+   "id": "2026-12-01-18:30-12",
+   "time": "18:30",
+   "at": "2026-12-01T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)製造業PMI【改定値】",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "52.7",
+     "previous": "52.7"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips",
+   "mkCode": "GB-PMIF"
+  },
+  {
+   "id": "2026-12-01-19:00-13",
    "time": "19:00",
    "at": "2026-12-01T19:00:00+09:00",
    "country": "欧",
    "currency": "EUR",
-   "title": "欧)消費者物価指数（HICP・概算値速報） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "ユーロ圏",
+   "title": "欧)消費者物価指数【速報値】",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "EU-ECPIA",
+   "bg": null,
    "values": [
     {
-     "forecast": "4.0%",
-     "previous": "4.0%",
-     "actual": ""
+     "forecast": "+3.8%",
+     "previous": "+4.0%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "-3.8pips"
-  },
-  {
-   "id": "2026-12-01-19:00-3",
-   "time": "19:00",
-   "at": "2026-12-01T19:00:00+09:00",
-   "country": "欧",
-   "currency": "EUR",
-   "title": "欧)消費者物価指数（HICP・概算値速報） 11月 [コア・前年比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "EU-ECPIA",
-   "values": [
+   "children": [
     {
-     "forecast": "2.7%",
-     "previous": "2.6%",
-     "actual": ""
+     "title": "消費者物価指数【速報値】【コア】",
+     "forecast": "+2.6%",
+     "previous": "+2.6%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "-3.8pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat124/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/cat566/"
+    }
+   ],
+   "prevMove": "-3.8pips",
+   "mkCode": "EU-ECPIA"
   },
   {
-   "id": "2026-12-01-23:45-4",
+   "id": "2026-12-01-22:00-14",
+   "time": "22:00",
+   "at": "2026-12-01T22:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)ブリーデンBOE副総裁の発言",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-01-23:45-15",
    "time": "23:45",
    "at": "2026-12-01T23:45:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・確報値） 11月 [製造業PMI・確報値]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)製造業PMI【改定値】",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIR",
+   "bg": "pink",
    "values": [
     {
      "forecast": "54.5",
-     "previous": "54.5",
-     "actual": ""
+     "previous": "54.5"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+1.3pips"
+   "prevMove": "+1.3pips",
+   "mkCode": "US-PMIR"
   },
   {
-   "id": "2026-12-01-24:00-5",
+   "id": "2026-12-01-24:00-16",
    "time": "24:00",
    "at": "2026-12-02T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)ISM製造業景気指数 11月",
-   "rank": null,
-   "mkImportance": 5,
+   "flag": "米国",
+   "title": "米)ISM製造業景況指数",
+   "rank": "S",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-NAPM",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "55.1",
-     "previous": "55.5",
-     "actual": ""
+     "forecast": "55.0",
+     "previous": "55.5"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+2.7pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/ism_1/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/ism/"
+    }
+   ],
+   "prevMove": "+2.7pips",
+   "mkCode": "US-NAPM"
   },
   {
-   "id": "2026-12-01-24:00-6",
+   "id": "2026-12-01-24:00-17",
    "time": "24:00",
    "at": "2026-12-02T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)JOLTS求人件数 10月",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)JOLTS求人",
+   "rank": "AA",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-JJC",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "744.5万人",
-     "previous": "752.3万人",
-     "actual": ""
+     "forecast": "7450千件",
+     "previous": "7523千件"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/jolts/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/jolts/"
+    }
+   ],
+   "prevMove": "+20.0pips",
+   "mkCode": "US-JJC"
+  },
+  {
+   "id": "2026-12-01-24:00-18",
+   "time": "24:00",
+   "at": "2026-12-02T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)建設支出",
+   "rank": "C",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "+0.8%",
+     "previous": "-1.9%"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat26/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1939/"
+    }
+   ],
+   "prevMove": "+2.7pips",
+   "mkCode": "US-CS"
+  },
+  {
+   "id": "2026-12-01-24:00-19",
+   "time": "24:00",
+   "at": "2026-12-02T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ボウマンFRB副議長の発言(投票権あり)",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-01-30:45-20",
+   "time": "30:45",
+   "at": "2026-12-02T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)住宅建設許可",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-7.9%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+20.0pips"
+   "prevMove": "+0.0pips",
+   "mkCode": "NZ-BP"
   }
- ]
+ ],
+ "resultsUpdated": "2026-11-29T15:44:17.520Z"
 }

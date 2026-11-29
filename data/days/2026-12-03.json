@@ -1,32 +1,39 @@
 {
  "date": "2026-12-03",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261203.html",
+ "fetched": "2026-11-29T15:44:17.545Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "エヌビディアのフアンCEOが上院銀行委員会の公開公聴会で証言(日本時間3日24時00分を予定)"
  ],
  "events": [
   {
-   "id": "2026-12-03-10:45-0",
-   "time": "10:45",
-   "at": "2026-12-03T10:45:00+09:00",
-   "country": "中",
-   "currency": "CNY",
-   "title": "中)RatingDogPMI（購買担当者景気指数） 11月 [RatingDogコンポジットPMI（購買担当者指数）]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-03-09:30-0",
+   "time": "09:30",
+   "at": "2026-12-03T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)貿易収支",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-CCPMI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "52.0",
-     "actual": ""
+     "forecast": "+15.11億",
+     "previous": "+28.26億"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+7.8pips"
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/cat408/"
+    }
+   ],
+   "prevMove": "-3.6pips",
+   "mkCode": "AU-TB"
   },
   {
    "id": "2026-12-03-10:45-1",
@@ -34,206 +41,371 @@
    "at": "2026-12-03T10:45:00+09:00",
    "country": "中",
    "currency": "CNY",
-   "title": "中)RatingDogPMI（購買担当者景気指数） 11月 [RatingDogサービス業PMI]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "中国",
+   "title": "中)RatingDog(旧財新)製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-CCPMI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "50.8",
-     "actual": ""
+     "forecast": "50.6",
+     "previous": "50.8"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+7.8pips"
+   "prevMove": "+7.8pips",
+   "mkCode": "CN-CCPMI"
   },
   {
-   "id": "2026-12-03-22:30-2",
+   "id": "2026-12-03-12:35-2",
+   "time": "12:35",
+   "at": "2026-12-03T12:35:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)10年利付国債入札",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "auction",
+   "bg": null,
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "-"
+  },
+  {
+   "id": "2026-12-03-17:50-3",
+   "time": "17:50",
+   "at": "2026-12-03T17:50:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)非製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "46.6",
+     "previous": "46.6"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-03-17:55-4",
+   "time": "17:55",
+   "at": "2026-12-03T17:55:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)非製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "54.0",
+     "previous": "54.0"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.1pips",
+   "mkCode": "DE-SPMIF"
+  },
+  {
+   "id": "2026-12-03-18:00-5",
+   "time": "18:00",
+   "at": "2026-12-03T18:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ圏",
+   "title": "欧)非製造業PMI【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "51.2",
+     "previous": "51.2"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+8.0pips",
+   "mkCode": "EU-SPMIF"
+  },
+  {
+   "id": "2026-12-03-18:00-6",
+   "time": "18:00",
+   "at": "2026-12-03T18:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ",
+   "title": "欧)ラガルドECB総裁の発言",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/ecb_2/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/ecb_4/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-03-18:30-7",
+   "time": "18:30",
+   "at": "2026-12-03T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)非製造業PMI【改定値】",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "52.0",
+     "previous": "52.0"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-0.5pips",
+   "mkCode": "GB-SPMIF"
+  },
+  {
+   "id": "2026-12-03-19:00-8",
+   "time": "19:00",
+   "at": "2026-12-03T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ圏",
+   "title": "欧)生産者物価指数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+1.5%",
+     "previous": "+2.5%"
+    },
+    {
+     "forecast": "+12.1%",
+     "previous": "+11.1%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "-2.8pips",
+   "mkCode": "EU-PPI"
+  },
+  {
+   "id": "2026-12-03-21:30-9",
+   "time": "21:30",
+   "at": "2026-12-03T21:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)チャレンジャー人員削減予定数",
+   "rank": "C",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-71.3%"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-03-22:30-10",
+   "time": "22:30",
+   "at": "2026-12-03T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "flag": "カナダ",
+   "title": "加)第3四半期労働生産性指数",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+1.0%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-18.5pips",
+   "mkCode": "CA-FLP"
+  },
+  {
+   "id": "2026-12-03-22:30-11",
    "time": "22:30",
    "at": "2026-12-03T22:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)新規失業保険申請件数 11/15 - 11/21 [継続受給者数]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)新規失業保険申請件数",
+   "rank": "AA",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IC",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "169.7万件",
-     "actual": ""
+     "forecast": "19.3万件",
+     "previous": "18.9万件"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+3.4pips"
-  },
-  {
-   "id": "2026-12-03-22:30-3",
-   "time": "22:30",
-   "at": "2026-12-03T22:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)新規失業保険申請件数 11/22 - 11/28",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IC",
-   "values": [
+   "links": [
     {
-     "forecast": "19.2万件",
-     "previous": "18.9万件",
-     "actual": ""
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat42/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat135/"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": ""
+   "prevMove": "+3.4pips",
+   "mkCode": "US-IC"
   },
   {
-   "id": "2026-12-03-23:45-4",
+   "id": "2026-12-03-23:45-12",
    "time": "23:45",
    "at": "2026-12-03T23:45:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・確報値） 11月 [非製造業PMI・確報値]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)非製造業PMI【改定値】",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIR",
+   "bg": "pink",
    "values": [
     {
      "forecast": "54.7",
-     "previous": "54.7",
-     "actual": ""
+     "previous": "54.7"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+1.3pips"
+   "prevMove": "+1.3pips",
+   "mkCode": "US-PMIR"
   },
   {
-   "id": "2026-12-03-23:45-5",
-   "time": "23:45",
-   "at": "2026-12-03T23:45:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・確報値） 11月 [コンポジットPMI・確報値]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIR",
-   "values": [
-    {
-     "forecast": "54.6",
-     "previous": "54.6",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+1.3pips"
-  },
-  {
-   "id": "2026-12-03-24:00-6",
+   "id": "2026-12-03-24:00-13",
    "time": "24:00",
    "at": "2026-12-04T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)ISM非製造業景気指数 11月",
-   "rank": null,
-   "mkImportance": 5,
+   "flag": "米国",
+   "title": "米)ISM非製造業景況指数",
+   "rank": "S",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-NMI",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "54.6",
-     "previous": "54.5",
-     "actual": ""
+     "forecast": "54.5",
+     "previous": "54.5"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+9.8pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/ism/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/ism_1/"
+    }
+   ],
+   "prevMove": "+9.8pips",
+   "mkCode": "US-NMI"
   },
   {
-   "id": "2026-12-03-24:00-7",
+   "id": "2026-12-03-24:00-14",
    "time": "24:00",
    "at": "2026-12-04T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)製造業新規受注 10月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)製造業受注指数",
+   "rank": "BB",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-MNO",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "0.4%",
-     "previous": "1.8%",
-     "actual": ""
+     "forecast": "+0.4%",
+     "previous": "+1.8%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+20.0pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat37/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1941/"
+    }
+   ],
+   "prevMove": "+20.0pips",
+   "mkCode": "US-MNO"
   },
   {
-   "id": "2026-12-03-24:00-8",
-   "time": "24:00",
-   "at": "2026-12-04T00:00:00+09:00",
+   "id": "2026-12-03-24:30-15",
+   "time": "24:30",
+   "at": "2026-12-04T00:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)耐久財受注（確報値） 10月 [前月比]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)週間天然ガス貯蔵量",
+   "rank": "B",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-DGOF",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "0.2%",
-     "previous": "0.2%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "-24"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+20.0pips"
-  },
-  {
-   "id": "2026-12-03-24:00-9",
-   "time": "24:00",
-   "at": "2026-12-04T00:00:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)耐久財受注（確報値） 10月 [輸送除くコア・前月比]",
-   "rank": null,
-   "mkImportance": 4,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-DGOF",
-   "values": [
-    {
-     "forecast": "0.5%",
-     "previous": "0.5%",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+20.0pips"
+   "links": []
   }
- ]
+ ],
+ "resultsUpdated": "2026-11-29T15:44:17.547Z"
 }

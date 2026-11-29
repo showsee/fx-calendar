@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-04",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261204.html",
+ "fetched": "2026-11-29T15:44:17.560Z",
+ "notes": [
+  "週末"
+ ],
+ "events": [
+  {
+   "id": "2026-12-04-16:45-0",
+   "time": "16:45",
+   "at": "2026-12-04T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)鉱工業生産",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.4%",
+     "previous": "-0.5%"
+    },
+    {
+     "forecast": "-",
+     "previous": "-1.3%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-12-04-16:45-1",
+   "time": "16:45",
+   "at": "2026-12-04T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)製造業生産指数",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+0.5%"
+    },
+    {
+     "forecast": "-",
+     "previous": "-0.7%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-12-04-18:30-2",
+   "time": "18:30",
+   "at": "2026-12-04T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)建設業PMI",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "44.3",
+     "previous": "43.6"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/pmi_1/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/pmi_2/"
+    }
+   ],
+   "prevMove": "+1.5pips",
+   "mkCode": "GB-CPMI"
+  },
+  {
+   "id": "2026-12-04-19:00-3",
+   "time": "19:00",
+   "at": "2026-12-04T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ圏",
+   "title": "欧)小売売上高",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.4%",
+     "previous": "-0.7%"
+    },
+    {
+     "forecast": "+0.4%",
+     "previous": "+0.4%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "+3.5pips",
+   "mkCode": "EU-RS"
+  },
+  {
+   "id": "2026-12-04-22:30-4",
+   "time": "22:30",
+   "at": "2026-12-04T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "flag": "カナダ",
+   "title": "加)失業率",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "6.6%",
+     "previous": "6.7%"
+    }
+   ],
+   "children": [
+    {
+     "title": "雇用ネット変化",
+     "forecast": "+2.00万人",
+     "previous": "-0.47万人"
+    }
+   ],
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/cat758/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-22:30-5",
+   "time": "22:30",
+   "at": "2026-12-04T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)雇用統計：非農業部門雇用者数",
+   "rank": "SS",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "+9.0万人",
+     "previous": "+16.5万人"
+    }
+   ],
+   "children": [
+    {
+     "title": "失業率",
+     "forecast": "4.1%",
+     "previous": "4.1%"
+    },
+    {
+     "title": "製造業雇用者数",
+     "forecast": "+1.5万人",
+     "previous": "+1.9万人"
+    },
+    {
+     "title": "平均時給(前月比)",
+     "forecast": "+0.3%",
+     "previous": "+0.4%",
+     "labels": [
+      "前月比",
+      "前年比"
+     ]
+    },
+    {
+     "title": "平均時給(前年比)",
+     "forecast": "+3.0%",
+     "previous": "+3.1%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat20/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat65/"
+    }
+   ],
+   "prevMove": "+10.7pips",
+   "mkCode": "US-NFP"
+  },
+  {
+   "id": "2026-12-04-24:00-6",
+   "time": "24:00",
+   "at": "2026-12-05T00:00:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "flag": "カナダ",
+   "title": "加)Ivey購買部協会指数",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "58.3"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/ivey/"
+    }
+   ],
+   "prevMove": "-8.9pips",
+   "mkCode": "CA-IVPMI"
+  },
+  {
+   "id": "2026-12-04-24:00-7",
+   "time": "24:00",
+   "at": "2026-12-05T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ミシガン大学消費者信頼感指数【速報値】",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "52.5",
+     "previous": "51.5"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat9/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat73/"
+    }
+   ],
+   "prevMove": "-8.9pips",
+   "mkCode": "US-MSIP"
+  },
+  {
+   "id": "2026-12-04-24:30-8",
+   "time": "24:30",
+   "at": "2026-12-05T00:30:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)ナーゲル独連銀総裁の発言",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  }
+ ],
+ "resultsUpdated": "2026-11-29T15:44:17.561Z"
+}

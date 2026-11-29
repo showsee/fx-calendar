@@ -1,8 +1,11 @@
 {
  "date": "2026-11-30",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261130.html",
+ "fetched": "2026-11-29T15:44:17.497Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "11月・月末(本日30日が11月月末での最後の営業日)",
+  "週明け"
  ],
  "events": [
   {
@@ -11,206 +14,643 @@
    "at": "2026-11-30T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)鉱工業生産（速報値） 10月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)鉱工業生産【速報値】",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-IPP",
+   "bg": null,
    "values": [
     {
-     "forecast": "2.8%",
-     "previous": "1.7%",
-     "actual": ""
+     "forecast": "+2.1%",
+     "previous": "+2.0%"
+    },
+    {
+     "forecast": "+2.7%",
+     "previous": "+1.7%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-0.5pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "-0.5pips",
+   "mkCode": "JP-IPP"
   },
   {
-   "id": "2026-11-30-10:30-1",
-   "time": "10:30",
-   "at": "2026-11-30T10:30:00+09:00",
-   "country": "中",
-   "currency": "CNY",
-   "title": "中)製造業PMI（購買担当者景気指数） 11月 [製造業PMI]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-11-30-08:50-1",
+   "time": "08:50",
+   "at": "2026-11-30T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)小売業販売額",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-PMI",
+   "bg": null,
    "values": [
     {
-     "forecast": "49.5",
-     "previous": "49.3",
-     "actual": ""
+     "forecast": "+2.7%",
+     "previous": "+2.3%"
+    }
+   ],
+   "children": [
+    {
+     "title": "百貨店・スーパー販売額",
+     "forecast": "-",
+     "previous": "+1.7%"
+    }
+   ],
+   "links": [],
+   "prevMove": "-0.5pips",
+   "mkCode": "JP-JRS"
+  },
+  {
+   "id": "2026-11-30-09:00-2",
+   "time": "09:00",
+   "at": "2026-11-30T09:00:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)ANZ企業景況感",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+52.5"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": ""
+   "prevMove": "+18.0pips",
+   "mkCode": "NZ-ANZ"
   },
   {
-   "id": "2026-11-30-10:30-2",
+   "id": "2026-11-30-09:30-3",
+   "time": "09:30",
+   "at": "2026-11-30T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)民間部門信用",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.5%",
+     "previous": "+0.6%"
+    },
+    {
+     "forecast": "-",
+     "previous": "+8.4%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-11-30-10:05-4",
+   "time": "10:05",
+   "at": "2026-11-30T10:05:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)植田日銀総裁の発言(あいさつ)",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1244/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/cat1245/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-11-30-10:30-5",
    "time": "10:30",
    "at": "2026-11-30T10:30:00+09:00",
    "country": "中",
    "currency": "CNY",
-   "title": "中)サービス業PMI（購買担当者景気指数） 11月 [サービス業PMI（購買担当者指数）]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "中国",
+   "title": "中)製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-SPMI",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "49.4",
+     "previous": "49.3"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "mkCode": "CN-PMI"
+  },
+  {
+   "id": "2026-11-30-10:30-6",
+   "time": "10:30",
+   "at": "2026-11-30T10:30:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "flag": "中国",
+   "title": "中)非製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
    "values": [
     {
      "forecast": "49.6",
-     "previous": "49.7",
-     "actual": ""
+     "previous": "49.7"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": ""
+   "mkCode": "CN-SPMI"
   },
   {
-   "id": "2026-11-30-22:00-3",
+   "id": "2026-11-30-14:00-7",
+   "time": "14:00",
+   "at": "2026-11-30T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)住宅着工戸数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-6.7%",
+     "previous": "-2.7%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.0pips",
+   "mkCode": "JP-HS"
+  },
+  {
+   "id": "2026-11-30-14:00-8",
+   "time": "14:00",
+   "at": "2026-11-30T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)建設工事受注",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-11.1%"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-11-30-14:00-9",
+   "time": "14:00",
+   "at": "2026-11-30T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": null,
+   "title": "日)植田日銀総裁の発言(記者会見)",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [
+    {
+     "forecast": "未定",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1244/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/cat1245/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-16:00-10",
+   "time": "16:00",
+   "at": "2026-11-30T16:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)小売売上高",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+1.3%",
+     "previous": "-2.0%"
+    },
+    {
+     "forecast": "-1.5%",
+     "previous": "-2.3%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-11-30-16:00-11",
+   "time": "16:00",
+   "at": "2026-11-30T16:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)輸入物価指数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+1.4%",
+     "previous": "+2.1%"
+    },
+    {
+     "forecast": "+11.7%",
+     "previous": "+10.4%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-11-30-17:00-12",
+   "time": "17:00",
+   "at": "2026-11-30T17:00:00+09:00",
+   "country": "ス",
+   "currency": null,
+   "flag": "スイス",
+   "title": "ス)KOF景気先行指数",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "108.0",
+     "previous": "107.6"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-11-30-17:00-13",
+   "time": "17:00",
+   "at": "2026-11-30T17:00:00+09:00",
+   "country": "ス",
+   "currency": null,
+   "flag": "スイス",
+   "title": "ス)第3四半期GDP",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.2%",
+     "previous": "+1.9%"
+    },
+    {
+     "forecast": "+3.2%",
+     "previous": "+2.8%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前期比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-11-30-18:30-14",
+   "time": "18:30",
+   "at": "2026-11-30T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)住宅ローン承認件数",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "53.0千件",
+     "previous": "53.4千件"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-11-30-18:30-15",
+   "time": "18:30",
+   "at": "2026-11-30T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)消費者信用残高",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+20億",
+     "previous": "+19億"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.5pips",
+   "mkCode": "GB-CB"
+  },
+  {
+   "id": "2026-11-30-18:30-16",
+   "time": "18:30",
+   "at": "2026-11-30T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)住宅証券融資高",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+35億",
+     "previous": "+39億"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-11-30-18:30-17",
+   "time": "18:30",
+   "at": "2026-11-30T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)マネーサプライM4",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+0.1%"
+    },
+    {
+     "forecast": "-",
+     "previous": "+3.9%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "+2.5pips",
+   "mkCode": "GB-MS"
+  },
+  {
+   "id": "2026-11-30-22:00-18",
    "time": "22:00",
    "at": "2026-11-30T22:00:00+09:00",
    "country": "独",
    "currency": "EUR",
-   "title": "独)消費者物価指数（速報） 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "ドイツ",
+   "title": "独)消費者物価指数【速報値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "DE-CPIP",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "-0.2%",
-     "actual": ""
+     "forecast": "-0.3%",
+     "previous": "-0.2%"
+    },
+    {
+     "forecast": "+2.7%",
+     "previous": "+2.8%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+4.9pips"
-  },
-  {
-   "id": "2026-11-30-22:00-4",
-   "time": "22:00",
-   "at": "2026-11-30T22:00:00+09:00",
-   "country": "独",
-   "currency": "EUR",
-   "title": "独)消費者物価指数（速報） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "DE-CPIP",
-   "values": [
+   "links": [
     {
-     "forecast": "",
-     "previous": "2.8%",
-     "actual": ""
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat621/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/cat543/"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+4.9pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "+4.9pips",
+   "mkCode": "DE-CPIP"
   },
   {
-   "id": "2026-11-30-22:30-5",
+   "id": "2026-11-30-22:30-19",
    "time": "22:30",
    "at": "2026-11-30T22:30:00+09:00",
    "country": "加",
    "currency": "CAD",
-   "title": "加)実質GDP 第3四半期 [前期比年率]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "カナダ",
+   "title": "加)GDP[前月比/前年比]",
+   "rank": "○",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CA-GDPQ",
-   "values": [
-    {
-     "forecast": "1.9%",
-     "previous": "3.3%",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+3.5pips"
-  },
-  {
-   "id": "2026-11-30-22:30-6",
-   "time": "22:30",
-   "at": "2026-11-30T22:30:00+09:00",
-   "country": "加",
-   "currency": "CAD",
-   "title": "加)実質GDP 09月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CA-GDP",
+   "bg": null,
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "0.0%",
-     "actual": ""
+     "previous": "±0.0%"
+    },
+    {
+     "forecast": "+1.1%",
+     "previous": "+1.5%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+11.1pips"
+   "children": [
+    {
+     "title": "第3四半期GDP",
+     "forecast": "+1.5%",
+     "previous": "+3.3%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/gdp_2/"
+    }
+   ],
+   "prevMove": "+11.1pips",
+   "mkCode": "CA-GDP"
   },
   {
-   "id": "2026-11-30-23:45-7",
+   "id": "2026-11-30-23:30-20",
+   "time": "23:30",
+   "at": "2026-11-30T23:30:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ",
+   "title": "欧)ラガルドECB総裁の発言",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/ecb_2/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/ecb_4/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-11-30-23:45-21",
    "time": "23:45",
    "at": "2026-11-30T23:45:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)シカゴ購買部協会景気指数（PMI） 11月 [シカゴ購買部協会景気指数]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)シカゴ購買部協会景気指数",
+   "rank": "BB",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-CPMI",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "55.3",
-     "actual": ""
+     "forecast": "55.0",
+     "previous": "55.3"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+11.3pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat25/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat93/"
+    }
+   ],
+   "prevMove": "+11.3pips",
+   "mkCode": "US-CPMI"
   },
   {
-   "id": "2026-11-30-24:00-8",
-   "time": "24:00",
-   "at": "2026-12-01T00:00:00+09:00",
+   "id": "2026-11-30-24:30-22",
+   "time": "24:30",
+   "at": "2026-12-01T00:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)卸売在庫（確報値） 10月 [卸売在庫・前月比・確報値]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)ダラス連銀製造業活動指数",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-WSIF",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "",
-     "actual": ""
+     "forecast": "+10.5",
+     "previous": "+13.4"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": ""
+   "links": []
+  },
+  {
+   "id": "2026-11-30-25:30-23",
+   "time": "25:30",
+   "at": "2026-12-01T01:30:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ",
+   "title": "欧)ラガルドECB総裁の発言",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/ecb_2/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/ecb_4/"
+    }
+   ],
+   "memo": "要人発言"
   }
- ]
+ ],
+ "resultsUpdated": "2026-11-29T15:44:17.504Z"
 }
