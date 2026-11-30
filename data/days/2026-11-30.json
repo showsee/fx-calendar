@@ -2,7 +2,7 @@
  "date": "2026-11-30",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261130.html",
- "fetched": "2026-11-29T15:44:17.497Z",
+ "fetched": "2026-11-30T03:04:04.822Z",
  "notes": [
   "11月・月末(本日30日が11月月末での最後の営業日)",
   "週明け"
@@ -168,7 +168,8 @@
    "values": [
     {
      "forecast": "49.4",
-     "previous": "49.3"
+     "previous": "49.3",
+     "actual": "49.4"
     }
    ],
    "children": [],
@@ -190,7 +191,8 @@
    "values": [
     {
      "forecast": "49.6",
-     "previous": "49.7"
+     "previous": "49.7",
+     "actual": "49.7"
     }
    ],
    "children": [],
@@ -663,5 +665,5 @@
    "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-11-30T01:00:28.161Z"
+ "resultsUpdated": "2026-11-30T03:04:04.827Z"
 }
