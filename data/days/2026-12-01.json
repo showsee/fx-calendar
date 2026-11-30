@@ -141,7 +141,9 @@
    "labels": [
     "前月比",
     "前年比"
-   ]
+   ],
+   "prevMove": "-2.5pips",
+   "mkCode": "GB-NHP"
   },
   {
    "id": "2026-12-01-16:30-5",
@@ -529,5 +531,5 @@
    "mkCode": "NZ-BP"
   }
  ],
- "resultsUpdated": "2026-11-29T15:44:17.520Z"
+ "resultsUpdated": "2026-11-30T01:00:28.164Z"
 }
