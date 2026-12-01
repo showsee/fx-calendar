@@ -2,10 +2,10 @@
  "date": "2026-12-01",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261201.html",
- "fetched": "2026-11-30T19:34:03.956Z",
+ "fetched": "2026-12-01T10:20:51.970Z",
  "notes": [
-  "12月・月初め(本日12月1日が月初めでの最初の営業日)",
-  "エヌビディアのフアンCEOが下院3委員会の非公開聴取に出席(時間未定)"
+  "12月・月初め(本日12月1日が12月月初めでの最初の営業日)",
+  "エヌビディアのフアンCEOが下院3委員会の非公開聴取に出席(時間未定で非公開)"
  ],
  "events": [
   {
@@ -23,14 +23,16 @@
    "values": [
     {
      "forecast": "2.4%",
-     "previous": "2.4%"
+     "previous": "2.4%",
+     "actual": "2.4%"
     }
    ],
    "children": [
     {
      "title": "有効求人倍率",
      "forecast": "1.19",
-     "previous": "1.19"
+     "previous": "1.19",
+     "actual": "1.19"
     }
    ],
    "links": []
@@ -50,7 +52,8 @@
    "values": [
     {
      "forecast": "-3.6%",
-     "previous": "+5.1%"
+     "previous": "+5.1%",
+     "actual": "-1.1%"
     }
    ],
    "children": [],
@@ -78,7 +81,8 @@
    "values": [
     {
      "forecast": "-250億",
-     "previous": "-272億"
+     "previous": "-272億",
+     "actual": "-377億AUD"
     }
    ],
    "children": [],
@@ -105,8 +109,9 @@
    "bg": null,
    "values": [
     {
-     "forecast": "51.5",
-     "previous": "52.0"
+     "forecast": "51.4",
+     "previous": "52.0",
+     "actual": "51.6"
     }
    ],
    "children": [],
@@ -129,11 +134,13 @@
    "values": [
     {
      "forecast": "-0.2%",
-     "previous": "±0.0%"
+     "previous": "±0.0%",
+     "actual": "-0.2%"
     },
     {
      "forecast": "+0.1%",
-     "previous": "+0.5%"
+     "previous": "+0.5%",
+     "actual": "0.0%"
     }
    ],
    "children": [],
@@ -224,7 +231,8 @@
    "values": [
     {
      "forecast": "47.9",
-     "previous": "47.9"
+     "previous": "47.9",
+     "actual": "47.6"
     }
    ],
    "children": [],
@@ -245,7 +253,8 @@
    "values": [
     {
      "forecast": "55.0",
-     "previous": "55.0"
+     "previous": "55.0",
+     "actual": "55.1"
     }
    ],
    "children": [],
@@ -285,7 +294,8 @@
    "values": [
     {
      "forecast": "52.9",
-     "previous": "52.9"
+     "previous": "52.9",
+     "actual": "53.0"
     }
    ],
    "children": [],
@@ -308,7 +318,8 @@
    "values": [
     {
      "forecast": "52.7",
-     "previous": "52.7"
+     "previous": "52.7",
+     "actual": "53.0"
     }
    ],
    "children": [],
@@ -331,14 +342,16 @@
    "values": [
     {
      "forecast": "+3.8%",
-     "previous": "+4.0%"
+     "previous": "+4.0%",
+     "actual": "+3.7%"
     }
    ],
    "children": [
     {
      "title": "消費者物価指数【速報値】【コア】",
      "forecast": "+2.6%",
-     "previous": "+2.6%"
+     "previous": "+2.6%",
+     "actual": "+3.7%"
     }
    ],
    "links": [
@@ -440,7 +453,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "7450千件",
+     "forecast": "7435千件",
      "previous": "7523千件"
     }
    ],
@@ -531,5 +544,5 @@
    "mkCode": "NZ-BP"
   }
  ],
- "resultsUpdated": "2026-11-30T19:34:03.963Z"
+ "resultsUpdated": "2026-12-01T10:20:51.978Z"
 }
