@@ -399,7 +399,8 @@
    "values": [
     {
      "forecast": "54.5",
-     "previous": "54.5"
+     "previous": "54.5",
+     "actual": "53.8"
     }
    ],
    "children": [],
@@ -422,7 +423,8 @@
    "values": [
     {
      "forecast": "55.0",
-     "previous": "55.5"
+     "previous": "55.5",
+     "actual": "55.4"
     }
    ],
    "children": [],
@@ -454,7 +456,8 @@
    "values": [
     {
      "forecast": "7435千件",
-     "previous": "7523千件"
+     "previous": "7523千件",
+     "actual": "7739千件"
     }
    ],
    "children": [],
@@ -486,7 +489,8 @@
    "values": [
     {
      "forecast": "+0.8%",
-     "previous": "-1.9%"
+     "previous": "-1.9%",
+     "actual": "+1.7%"
     }
    ],
    "children": [],
@@ -535,7 +539,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-7.9%"
+     "previous": "-7.9%",
+     "actual": "-1.1%"
     }
    ],
    "children": [],
@@ -544,5 +549,5 @@
    "mkCode": "NZ-BP"
   }
  ],
- "resultsUpdated": "2026-12-01T10:20:51.978Z"
+ "resultsUpdated": "2026-12-02T09:19:38.613Z"
 }
