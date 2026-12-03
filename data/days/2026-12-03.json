@@ -2,8 +2,9 @@
  "date": "2026-12-03",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261203.html",
- "fetched": "2026-12-02T17:11:07.915Z",
+ "fetched": "2026-12-03T07:56:49.574Z",
  "notes": [
+  "片山財務相とベッセント米財務長官がオンライン会談(日本時間3日夜を予定)",
   "エヌビディアのフアンCEOが上院銀行委員会の公開公聴会で証言(日本時間3日24時00分を予定)"
  ],
  "events": [
@@ -22,7 +23,8 @@
    "values": [
     {
      "forecast": "+15.11億",
-     "previous": "+28.26億"
+     "previous": "+28.26億",
+     "actual": "+15.38億AUD"
     }
    ],
    "children": [],
@@ -50,7 +52,8 @@
    "values": [
     {
      "forecast": "50.6",
-     "previous": "50.8"
+     "previous": "50.8",
+     "actual": "51.4"
     }
    ],
    "children": [],
@@ -209,7 +212,7 @@
      "previous": "+2.5%"
     },
     {
-     "forecast": "+12.1%",
+     "forecast": "+12.6%",
      "previous": "+11.1%"
     }
    ],
@@ -282,7 +285,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "19.3万件",
+     "forecast": "19.2万件",
      "previous": "18.9万件"
     }
    ],
@@ -337,7 +340,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "54.5",
+     "forecast": "54.6",
      "previous": "54.5"
     }
    ],
@@ -409,5 +412,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-02T17:11:07.918Z"
+ "resultsUpdated": "2026-12-03T07:56:49.578Z"
 }
