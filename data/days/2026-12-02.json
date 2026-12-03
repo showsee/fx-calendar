@@ -160,7 +160,8 @@
    "values": [
     {
      "forecast": "6.5%",
-     "previous": "6.5%"
+     "previous": "6.5%",
+     "actual": "6.6%"
     }
    ],
    "children": [],
@@ -198,7 +199,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+6.1%"
+     "previous": "+6.1%",
+     "actual": "-3.6%"
     }
    ],
    "children": [],
@@ -221,7 +223,8 @@
    "values": [
     {
      "forecast": "+8.0万人",
-     "previous": "+8.6万人"
+     "previous": "+8.6万人",
+     "actual": "+76千人"
     }
    ],
    "children": [],
@@ -253,7 +256,8 @@
    "values": [
     {
      "forecast": "85.0万バレル",
-     "previous": "+110.9万"
+     "previous": "+110.9万",
+     "actual": "328.8万バレル"
     }
    ],
    "children": [],
@@ -271,5 +275,5 @@
    "mkCode": "US-COI"
   }
  ],
- "resultsUpdated": "2026-12-02T03:12:16.820Z"
+ "resultsUpdated": "2026-12-03T11:46:00.877Z"
 }

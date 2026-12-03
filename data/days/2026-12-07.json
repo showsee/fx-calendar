@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-07",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-07-19:00-0",
+   "time": "19:00",
+   "at": "2026-12-07T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)実質ＧＤＰ（確報値） 第3四半期 [前期比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-GDPF",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-11.6pips"
+  },
+  {
+   "id": "2026-12-07-19:00-1",
+   "time": "19:00",
+   "at": "2026-12-07T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)実質ＧＤＰ（確報値） 第3四半期 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-GDPF",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "1.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-11.6pips"
+  }
+ ]
+}

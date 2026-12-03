@@ -93,7 +93,8 @@
    "values": [
     {
      "forecast": "46.6",
-     "previous": "46.6"
+     "previous": "46.6",
+     "actual": "47.7"
     }
    ],
    "children": [],
@@ -114,7 +115,8 @@
    "values": [
     {
      "forecast": "54.0",
-     "previous": "54.0"
+     "previous": "54.0",
+     "actual": "55.1"
     }
    ],
    "children": [],
@@ -137,7 +139,8 @@
    "values": [
     {
      "forecast": "51.2",
-     "previous": "51.2"
+     "previous": "51.2",
+     "actual": "51.4"
     }
    ],
    "children": [],
@@ -186,7 +189,8 @@
    "values": [
     {
      "forecast": "52.0",
-     "previous": "52.0"
+     "previous": "52.0",
+     "actual": "53.3"
     }
    ],
    "children": [],
@@ -209,11 +213,13 @@
    "values": [
     {
      "forecast": "+1.5%",
-     "previous": "+2.5%"
+     "previous": "+2.5%",
+     "actual": "1.7%"
     },
     {
      "forecast": "+12.6%",
-     "previous": "+11.1%"
+     "previous": "+11.1%",
+     "actual": "13.1%"
     }
    ],
    "children": [],
@@ -240,7 +246,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-71.3%"
+     "previous": "-71.3%",
+     "actual": "5.6%"
     }
    ],
    "children": [],
@@ -412,5 +419,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-03T07:56:49.578Z"
+ "resultsUpdated": "2026-12-03T11:46:00.882Z"
 }
