@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-08",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-08-08:50-0",
+   "time": "08:50",
+   "at": "2026-12-08T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)実質GDP２次速報値 第3四半期 [前期比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-JGDPP",
+   "values": [
+    {
+     "forecast": "0.0%",
+     "previous": "0.0%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-6.6pips"
+  },
+  {
+   "id": "2026-12-08-08:50-1",
+   "time": "08:50",
+   "at": "2026-12-08T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)実質GDP２次速報値 第3四半期 [前期比年率]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-JGDPP",
+   "values": [
+    {
+     "forecast": "-0.1%",
+     "previous": "-0.1%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-6.6pips"
+  },
+  {
+   "id": "2026-12-08-08:50-2",
+   "time": "08:50",
+   "at": "2026-12-08T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)国際収支 10月 [経常収支]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-JBOP",
+   "values": [
+    {
+     "forecast": "27800億円",
+     "previous": "23723億円",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-08-08:50-3",
+   "time": "08:50",
+   "at": "2026-12-08T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)国際収支 10月 [貿易収支]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-JBOP",
+   "values": [
+    {
+     "forecast": "-2110億円",
+     "previous": "-1875億円",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-08-09:01-4",
+   "time": "09:01",
+   "at": "2026-12-08T09:01:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)BRC既存店売上高 11月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-BRC",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "1.1%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.0pips"
+  },
+  {
+   "id": "2026-12-08-12:30-5",
+   "time": "12:30",
+   "at": "2026-12-08T12:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)中銀政策金利 12月 [豪中銀政策金利]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-RBA",
+   "values": [
+    {
+     "forecast": "4.85%",
+     "previous": "4.85%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.5pips"
+  },
+  {
+   "id": "2026-12-08-22:30-6",
+   "time": "22:30",
+   "at": "2026-12-08T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)貿易収支 10月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-TB",
+   "values": [
+    {
+     "forecast": "-1200億ドル",
+     "previous": "-1050億ドル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.8pips"
+  },
+  {
+   "id": "2026-12-08-22:30-7",
+   "time": "22:30",
+   "at": "2026-12-08T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "title": "加)国際商品貿易 10月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CA-MTB",
+   "values": [
+    {
+     "forecast": "48.5億カナダドル",
+     "previous": "53.5億カナダドル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.8pips"
+  },
+  {
+   "id": "2026-12-08-22:30-8",
+   "time": "22:30",
+   "at": "2026-12-08T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)非農業部門労働生産性指数（確報値） 第3四半期 [非農業部門労働生産性・前期比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-NFLPF",
+   "values": [
+    {
+     "forecast": "3.6%",
+     "previous": "3.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-18.5pips"
+  }
+ ]
+}

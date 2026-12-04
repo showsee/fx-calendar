@@ -270,7 +270,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+1.0%"
+     "previous": "+1.0%",
+     "actual": "-0.6%"
     }
    ],
    "children": [],
@@ -293,7 +294,8 @@
    "values": [
     {
      "forecast": "19.2万件",
-     "previous": "18.9万件"
+     "previous": "18.9万件",
+     "actual": "18.1万件"
     }
    ],
    "children": [],
@@ -325,7 +327,8 @@
    "values": [
     {
      "forecast": "54.7",
-     "previous": "54.7"
+     "previous": "54.7",
+     "actual": "53.8"
     }
    ],
    "children": [],
@@ -348,7 +351,8 @@
    "values": [
     {
      "forecast": "54.6",
-     "previous": "54.5"
+     "previous": "54.5",
+     "actual": "55.8"
     }
    ],
    "children": [],
@@ -380,7 +384,8 @@
    "values": [
     {
      "forecast": "+0.4%",
-     "previous": "+1.8%"
+     "previous": "+1.8%",
+     "actual": "+1.0%"
     }
    ],
    "children": [],
@@ -419,5 +424,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-03T11:46:00.882Z"
+ "resultsUpdated": "2026-12-04T07:25:40.676Z"
 }
