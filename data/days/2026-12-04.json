@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261204.html",
- "fetched": "2026-12-03T21:17:46.505Z",
+ "fetched": "2026-12-04T06:52:47.296Z",
  "notes": [
   "週末"
  ],
@@ -111,11 +111,11 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+0.4%",
+     "forecast": "+0.3%",
      "previous": "-0.7%"
     },
     {
-     "forecast": "+0.4%",
+     "forecast": "+0.3%",
      "previous": "+0.4%"
     }
    ],
@@ -142,14 +142,14 @@
    "bg": null,
    "values": [
     {
-     "forecast": "6.6%",
+     "forecast": "6.7%",
      "previous": "6.7%"
     }
    ],
    "children": [
     {
      "title": "雇用ネット変化",
-     "forecast": "+2.00万人",
+     "forecast": "+1.80万人",
      "previous": "-0.47万人"
     }
    ],
@@ -218,7 +218,24 @@
    "mkCode": "US-NFP"
   },
   {
-   "id": "2026-12-04-24:00-6",
+   "id": "2026-12-04-23:30-6",
+   "time": "23:30",
+   "at": "2026-12-04T23:30:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)ナーゲル独連銀総裁の発言",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-04-24:00-7",
    "time": "24:00",
    "at": "2026-12-05T00:00:00+09:00",
    "country": "加",
@@ -246,7 +263,7 @@
    "mkCode": "CA-IVPMI"
   },
   {
-   "id": "2026-12-04-24:00-7",
+   "id": "2026-12-04-24:00-8",
    "time": "24:00",
    "at": "2026-12-05T00:00:00+09:00",
    "country": "米",
@@ -259,7 +276,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "52.5",
+     "forecast": "53.1",
      "previous": "51.5"
     }
    ],
@@ -276,24 +293,7 @@
    ],
    "prevMove": "-8.9pips",
    "mkCode": "US-MSIP"
-  },
-  {
-   "id": "2026-12-04-24:30-8",
-   "time": "24:30",
-   "at": "2026-12-05T00:30:00+09:00",
-   "country": "独",
-   "currency": "EUR",
-   "flag": "ドイツ",
-   "title": "独)ナーゲル独連銀総裁の発言",
-   "rank": "△",
-   "emphasis": 0,
-   "kind": "speech",
-   "bg": "yellow",
-   "values": [],
-   "children": [],
-   "links": [],
-   "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-03T21:17:46.509Z"
+ "resultsUpdated": "2026-12-04T06:52:47.299Z"
 }
