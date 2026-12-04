@@ -149,14 +149,16 @@
    "values": [
     {
      "forecast": "6.7%",
-     "previous": "6.7%"
+     "previous": "6.7%",
+     "actual": "6.4%"
     }
    ],
    "children": [
     {
      "title": "雇用ネット変化",
      "forecast": "+1.80万人",
-     "previous": "-0.47万人"
+     "previous": "-0.47万人",
+     "actual": "2.39万人"
     }
    ],
    "links": [
@@ -181,19 +183,22 @@
    "values": [
     {
      "forecast": "+9.0万人",
-     "previous": "+16.5万人"
+     "previous": "+16.5万人",
+     "actual": "-6千人"
     }
    ],
    "children": [
     {
      "title": "失業率",
      "forecast": "4.1%",
-     "previous": "4.1%"
+     "previous": "4.1%",
+     "actual": "4.0%"
     },
     {
      "title": "製造業雇用者数",
      "forecast": "+1.5万人",
-     "previous": "+1.9万人"
+     "previous": "+1.9万人",
+     "actual": "+13千人"
     },
     {
      "title": "平均時給(前月比)",
@@ -202,12 +207,14 @@
      "labels": [
       "前月比",
       "前年比"
-     ]
+     ],
+     "actual": "0.2%"
     },
     {
      "title": "平均時給(前年比)",
      "forecast": "+3.0%",
-     "previous": "+3.1%"
+     "previous": "+3.1%",
+     "actual": "3.0%"
     }
    ],
    "links": [
@@ -255,7 +262,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "58.3"
+     "previous": "58.3",
+     "actual": "55.8"
     }
    ],
    "children": [],
@@ -283,7 +291,8 @@
    "values": [
     {
      "forecast": "53.1",
-     "previous": "51.5"
+     "previous": "51.5",
+     "actual": "55.7"
     }
    ],
    "children": [],
@@ -301,5 +310,5 @@
    "mkCode": "US-MSIP"
   }
  ],
- "resultsUpdated": "2026-12-04T10:53:28.623Z"
+ "resultsUpdated": "2026-12-04T16:13:47.569Z"
 }

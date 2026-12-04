@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-09",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-09-10:00-0",
+   "time": "10:00",
+   "at": "2026-12-09T10:00:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "title": "NZ)NZ中銀政策金利 12月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "NZ-BONZ",
+   "values": [
+    {
+     "forecast": "3.00%",
+     "previous": "2.75%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.4pips"
+  },
+  {
+   "id": "2026-12-09-10:30-1",
+   "time": "10:30",
+   "at": "2026-12-09T10:30:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)生産者物価指数（PPI） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-PPI",
+   "values": [
+    {
+     "forecast": "5.3%",
+     "previous": "5.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.5pips"
+  },
+  {
+   "id": "2026-12-09-10:30-2",
+   "time": "10:30",
+   "at": "2026-12-09T10:30:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)消費者物価指数（CPI） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-CPI",
+   "values": [
+    {
+     "forecast": "0.6%",
+     "previous": "0.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.5pips"
+  },
+  {
+   "id": "2026-12-09-23:45-3",
+   "time": "23:45",
+   "at": "2026-12-09T23:45:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "title": "加)中銀政策金利 12月 [カナダ中銀政策金利]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CA-BOC",
+   "values": [
+    {
+     "forecast": "2.75%",
+     "previous": "2.50%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.5pips"
+  },
+  {
+   "id": "2026-12-09-24:00-4",
+   "time": "24:00",
+   "at": "2026-12-10T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)中古住宅販売件数 11月 [中古住宅販売件数]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-EHS",
+   "values": [
+    {
+     "forecast": "369万件",
+     "previous": "375万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.8pips"
+  },
+  {
+   "id": "2026-12-09-24:00-5",
+   "time": "24:00",
+   "at": "2026-12-10T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)卸売在庫（確報値） 10月 [卸売在庫・前月比・確報値]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-WSIF",
+   "values": [
+    {
+     "forecast": "0.9%",
+     "previous": "0.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.0pips"
+  },
+  {
+   "id": "2026-12-09-24:30-6",
+   "time": "24:30",
+   "at": "2026-12-10T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 11/28 - 12/04 [原油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "328.8万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.0pips"
+  },
+  {
+   "id": "2026-12-09-24:30-7",
+   "time": "24:30",
+   "at": "2026-12-10T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 11/28 - 12/04 [ガソリン在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "113.8万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.0pips"
+  },
+  {
+   "id": "2026-12-09-24:30-8",
+   "time": "24:30",
+   "at": "2026-12-10T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 11/28 - 12/04 [留出油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "119.3万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.0pips"
+  },
+  {
+   "id": "2026-12-09-28:00-9",
+   "time": "28:00",
+   "at": "2026-12-10T04:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)FRB政策金利(FOMC) 12月 [上限金利]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-FOMC",
+   "values": [
+    {
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.6pips"
+  },
+  {
+   "id": "2026-12-09-28:00-10",
+   "time": "28:00",
+   "at": "2026-12-10T04:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)FRB政策金利(FOMC) 12月 [下限金利]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-FOMC",
+   "values": [
+    {
+     "forecast": "4.00%",
+     "previous": "3.75%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.6pips"
+  }
+ ]
+}
