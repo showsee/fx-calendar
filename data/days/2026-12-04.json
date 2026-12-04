@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261204.html",
- "fetched": "2026-12-04T06:52:47.296Z",
+ "fetched": "2026-12-04T10:53:28.619Z",
  "notes": [
   "週末"
  ],
@@ -22,11 +22,13 @@
    "values": [
     {
      "forecast": "+0.4%",
-     "previous": "-0.5%"
+     "previous": "-0.5%",
+     "actual": "+1.7%"
     },
     {
      "forecast": "-",
-     "previous": "-1.3%"
+     "previous": "-1.3%",
+     "actual": "+0.5%"
     }
    ],
    "children": [],
@@ -51,7 +53,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+0.5%"
+     "previous": "+0.5%",
+     "actual": "+2.2%"
     },
     {
      "forecast": "-",
@@ -80,7 +83,8 @@
    "values": [
     {
      "forecast": "44.3",
-     "previous": "43.6"
+     "previous": "43.6",
+     "actual": "43.0"
     }
    ],
    "children": [],
@@ -112,11 +116,13 @@
    "values": [
     {
      "forecast": "+0.3%",
-     "previous": "-0.7%"
+     "previous": "-0.7%",
+     "actual": "+0.4%"
     },
     {
      "forecast": "+0.3%",
-     "previous": "+0.4%"
+     "previous": "+0.4%",
+     "actual": "+0.1%"
     }
    ],
    "children": [],
@@ -295,5 +301,5 @@
    "mkCode": "US-MSIP"
   }
  ],
- "resultsUpdated": "2026-12-04T06:52:47.299Z"
+ "resultsUpdated": "2026-12-04T10:53:28.623Z"
 }
