@@ -1,32 +1,34 @@
 {
  "date": "2026-12-08",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261208.html",
+ "fetched": "2026-12-06T02:55:04.571Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "-"
  ],
  "events": [
   {
-   "id": "2026-12-08-08:50-0",
-   "time": "08:50",
-   "at": "2026-12-08T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)実質GDP２次速報値 第3四半期 [前期比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-08-06:45-0",
+   "time": "06:45",
+   "at": "2026-12-08T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)第3四半期製造業売上高",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-JGDPP",
+   "bg": null,
    "values": [
     {
-     "forecast": "0.0%",
-     "previous": "0.0%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "+0.8%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-6.6pips"
+   "prevMove": "-8.2pips",
+   "mkCode": "NZ-MOF"
   },
   {
    "id": "2026-12-08-08:50-1",
@@ -34,22 +36,46 @@
    "at": "2026-12-08T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)実質GDP２次速報値 第3四半期 [前期比年率]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)第3四半期GDP【改定値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-JGDPP",
+   "bg": null,
    "values": [
     {
-     "forecast": "-0.1%",
-     "previous": "-0.1%",
-     "actual": ""
+     "forecast": "±0.0%",
+     "previous": "±0.0%"
+    },
+    {
+     "forecast": "±0.0%",
+     "previous": "-0.1%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "-6.6pips"
+   "children": [
+    {
+     "title": "名目GDP【改定値】",
+     "forecast": "+0.4%",
+     "previous": "+0.4%"
+    },
+    {
+     "title": "GDPデフレーター【改定値】",
+     "forecast": "+2.4%",
+     "previous": "+2.4%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/gdp_1/"
+    }
+   ],
+   "labels": [
+    "前期比",
+    "前期比年率"
+   ],
+   "prevMove": "-6.6pips",
+   "mkCode": "JP-JGDPP"
   },
   {
    "id": "2026-12-08-08:50-2",
@@ -57,22 +83,22 @@
    "at": "2026-12-08T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)国際収支 10月 [経常収支]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)貿易収支(国際収支)",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-JBOP",
+   "bg": null,
    "values": [
     {
-     "forecast": "27800億円",
-     "previous": "23723億円",
-     "actual": ""
+     "forecast": "-2099億",
+     "previous": "-1875億"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "-1.3pips",
+   "mkCode": "JP-JBOP"
   },
   {
    "id": "2026-12-08-08:50-3",
@@ -80,137 +106,387 @@
    "at": "2026-12-08T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)国際収支 10月 [貿易収支]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)経常収支(国際収支)",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-JBOP",
+   "bg": null,
    "values": [
     {
-     "forecast": "-2110億円",
-     "previous": "-1875億円",
-     "actual": ""
+     "forecast": "+27686億",
+     "previous": "+23723億"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "-1.3pips",
+   "mkCode": "JP-JBOP"
   },
   {
-   "id": "2026-12-08-09:01-4",
-   "time": "09:01",
-   "at": "2026-12-08T09:01:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)BRC既存店売上高 11月",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-08-09:30-4",
+   "time": "09:30",
+   "at": "2026-12-08T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)NAB企業景況感指数",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-BRC",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "1.1%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "-2"
+    }
+   ],
+   "children": [
+    {
+     "title": "NAB企業信頼感指数",
+     "forecast": "-",
+     "previous": "-15"
+    }
+   ],
+   "links": [],
+   "prevMove": "-2.2pips",
+   "mkCode": "AU-NAB"
+  },
+  {
+   "id": "2026-12-08-09:30-5",
+   "time": "09:30",
+   "at": "2026-12-08T09:30:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "flag": null,
+   "title": "中)貿易収支",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "未定",
+     "previous": ""
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+4.0pips"
+   "links": []
   },
   {
-   "id": "2026-12-08-12:30-5",
+   "id": "2026-12-08-12:30-6",
    "time": "12:30",
    "at": "2026-12-08T12:30:00+09:00",
    "country": "豪",
    "currency": "AUD",
-   "title": "豪)中銀政策金利 12月 [豪中銀政策金利]",
-   "rank": null,
-   "mkImportance": 4,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "AU-RBA",
+   "flag": "オーストラリア",
+   "title": "豪)RBA政策金利＆声明発表",
+   "rank": "◎",
+   "emphasis": 0,
+   "kind": "policy",
+   "bg": "orange",
    "values": [
     {
-     "forecast": "4.85%",
-     "previous": "4.85%",
-     "actual": ""
+     "forecast": "4.85%   据え置き",
+     "previous": "25bp  利上げ   4.85%"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/rba/"
+    }
+   ],
+   "prevMove": "-4.5pips",
+   "mkCode": "AU-RBA"
+  },
+  {
+   "id": "2026-12-08-12:35-7",
+   "time": "12:35",
+   "at": "2026-12-08T12:35:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)30年利付国債入札",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "auction",
+   "bg": null,
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "-"
+  },
+  {
+   "id": "2026-12-08-13:30-8",
+   "time": "13:30",
+   "at": "2026-12-08T13:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)ブロックRBA総裁の記者会見",
+   "rank": "◎",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/rba_3/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-08-14:00-9",
+   "time": "14:00",
+   "at": "2026-12-08T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)景気ウォッチャー調査[現状判断DI]",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "45.7",
+     "previous": "46.1"
+    }
+   ],
+   "children": [
+    {
+     "title": "[先行き判断DI]",
+     "forecast": "46.2",
+     "previous": "46.5"
+    }
+   ],
+   "links": [],
+   "prevMove": "+1.6pips",
+   "mkCode": "JP-BW"
+  },
+  {
+   "id": "2026-12-08-16:00-10",
+   "time": "16:00",
+   "at": "2026-12-08T16:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)鉱工業生産",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "±0.0%",
+     "previous": "+0.7%"
+    },
+    {
+     "forecast": "+0.2%",
+     "previous": "+0.4%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-4.5pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "-10.8pips",
+   "mkCode": "DE-IP"
   },
   {
-   "id": "2026-12-08-22:30-6",
-   "time": "22:30",
-   "at": "2026-12-08T22:30:00+09:00",
+   "id": "2026-12-08-16:45-11",
+   "time": "16:45",
+   "at": "2026-12-08T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)貿易収支",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-73.14億"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-08-16:45-12",
+   "time": "16:45",
+   "at": "2026-12-08T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)経常収支",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-27億"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-08-20:00-13",
+   "time": "20:00",
+   "at": "2026-12-08T20:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)貿易収支 10月",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)NFIB中小企業楽観指数",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-TB",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "-1200億ドル",
-     "previous": "-1050億ドル",
-     "actual": ""
+     "forecast": "98.1",
+     "previous": "97.8"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+2.8pips"
+   "links": []
   },
   {
-   "id": "2026-12-08-22:30-7",
+   "id": "2026-12-08-22:30-14",
    "time": "22:30",
    "at": "2026-12-08T22:30:00+09:00",
    "country": "加",
    "currency": "CAD",
-   "title": "加)国際商品貿易 10月",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "カナダ",
+   "title": "加)貿易収支",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CA-MTB",
+   "bg": null,
    "values": [
     {
-     "forecast": "48.5億カナダドル",
-     "previous": "53.5億カナダドル",
-     "actual": ""
+     "forecast": "+48.9億",
+     "previous": "+53.5億"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+2.8pips"
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/cat756/"
+    }
+   ],
+   "prevMove": "+2.8pips",
+   "mkCode": "CA-MTB"
   },
   {
-   "id": "2026-12-08-22:30-8",
+   "id": "2026-12-08-22:30-15",
    "time": "22:30",
    "at": "2026-12-08T22:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)非農業部門労働生産性指数（確報値） 第3四半期 [非農業部門労働生産性・前期比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)貿易収支",
+   "rank": "A",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-NFLPF",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "3.6%",
-     "previous": "3.6%",
-     "actual": ""
+     "forecast": "-1190億",
+     "previous": "-1050億"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "-18.5pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat16/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat69/"
+    }
+   ],
+   "prevMove": "+2.8pips",
+   "mkCode": "US-TB"
+  },
+  {
+   "id": "2026-12-08-22:30-16",
+   "time": "22:30",
+   "at": "2026-12-08T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)第3四半期非農業部門労働生産性【改定値】",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "+4.2%",
+     "previous": "+3.6%"
+    }
+   ],
+   "children": [
+    {
+     "title": "単位労働費用【改定値】",
+     "forecast": "-1.3%",
+     "previous": "-0.7%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat18/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat239/"
+    }
+   ],
+   "prevMove": "-18.5pips",
+   "mkCode": "US-NFLPF"
+  },
+  {
+   "id": "2026-12-08-27:00-17",
+   "time": "27:00",
+   "at": "2026-12-09T03:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)10年債入札",
+   "rank": "S",
+   "emphasis": 2,
+   "kind": "auction",
+   "bg": "pink",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat232/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat231/"
+    }
+   ],
+   "memo": "390億ドル"
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-06T02:55:04.574Z"
 }
