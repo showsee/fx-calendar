@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-11",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261211.html",
+ "fetched": "2026-12-06T15:50:57.635Z",
+ "notes": [
+  "週末",
+  "米国の連邦政府のつなぎ予算の失効期限(米国時間12月11日いっぱいで失効)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-11-06:30-0",
+   "time": "06:30",
+   "at": "2026-12-11T06:30:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)製造業PMI",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "54.9"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-11-16:00-1",
+   "time": "16:00",
+   "at": "2026-12-11T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)鉱工業生産[前月比/前年比]",
+   "rank": "○",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-0.2%",
+     "previous": "+0.3%"
+    },
+    {
+     "forecast": "+1.4%",
+     "previous": "+3.1%"
+    }
+   ],
+   "children": [
+    {
+     "title": "製造業生産高[前月比/前年比]",
+     "forecast": "-0.1%",
+     "previous": "+0.7%"
+    },
+    {
+     "title": "製造業生産高[前月比/前年比]",
+     "forecast": "+3.9%",
+     "previous": "+4.4%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat745/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat440/"
+    }
+   ],
+   "prevMove": "-1.5pips",
+   "mkCode": "GB-IP"
+  },
+  {
+   "id": "2026-12-11-16:00-2",
+   "time": "16:00",
+   "at": "2026-12-11T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)GDP",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.1%",
+     "previous": "+0.2%"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/gdp_1/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/gdp_1/"
+    }
+   ],
+   "prevMove": "-1.5pips",
+   "mkCode": "GB-GDPM"
+  },
+  {
+   "id": "2026-12-11-16:00-3",
+   "time": "16:00",
+   "at": "2026-12-11T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)商品貿易収支／貿易収支",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-207.00億",
+     "previous": "-222.91億"
+    },
+    {
+     "forecast": "-34.50億",
+     "previous": "-51.34億"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.5pips",
+   "mkCode": "GB-TB"
+  },
+  {
+   "id": "2026-12-11-16:45-4",
+   "time": "16:45",
+   "at": "2026-12-11T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)消費者物価指数【改定値】",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-0.7%",
+     "previous": "-0.7%"
+    },
+    {
+     "forecast": "+2.9%",
+     "previous": "+2.9%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前期比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-12-11-22:30-5",
+   "time": "22:30",
+   "at": "2026-12-11T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "flag": "カナダ",
+   "title": "加)住宅建設許可",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+1.0%",
+     "previous": "-4.1%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips",
+   "mkCode": "CA-BP"
+  },
+  {
+   "id": "2026-12-11-23:40-6",
+   "time": "23:40",
+   "at": "2026-12-11T23:40:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)バーキン：リッチモンド連銀総裁の発言(投票権なし)",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-11-23:40-7",
+   "time": "23:40",
+   "at": "2026-12-11T23:40:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)グールズビー：シカゴ連銀総裁の発言(投票権なし)",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-11-28:00-8",
+   "time": "28:00",
+   "at": "2026-12-12T04:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ウォラーFRB理事の発言(投票権あり)",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-11-28:15-9",
+   "time": "28:15",
+   "at": "2026-12-12T04:15:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)クックFRB理事の発言(投票権あり)",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-11-28:15-10",
+   "time": "28:15",
+   "at": "2026-12-12T04:15:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": []
+  }
+ ],
+ "resultsUpdated": "2026-12-06T15:50:57.637Z"
+}
