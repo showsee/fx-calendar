@@ -371,7 +371,8 @@
    "values": [
     {
      "forecast": "98.2",
-     "previous": "97.8"
+     "previous": "97.8",
+     "actual": "95.2"
     }
    ],
    "children": [],
@@ -392,7 +393,8 @@
    "values": [
     {
      "forecast": "+49.0億",
-     "previous": "+53.5億"
+     "previous": "+53.5億",
+     "actual": "45.4億カナダドル"
     }
    ],
    "children": [],
@@ -420,7 +422,8 @@
    "values": [
     {
      "forecast": "-1193億",
-     "previous": "-1050億"
+     "previous": "-1050億",
+     "actual": "-1203億USD"
     }
    ],
    "children": [],
@@ -452,14 +455,16 @@
    "values": [
     {
      "forecast": "+4.5%",
-     "previous": "+3.6%"
+     "previous": "+3.6%",
+     "actual": "4.9%"
     }
    ],
    "children": [
     {
      "title": "単位労働費用【改定値】",
      "forecast": "-1.4%",
-     "previous": "-0.7%"
+     "previous": "-0.7%",
+     "actual": "-2.0%"
     }
    ],
    "links": [
@@ -502,5 +507,5 @@
    "memo": "390億ドル"
   }
  ],
- "resultsUpdated": "2026-12-08T07:22:39.856Z"
+ "resultsUpdated": "2026-12-08T20:41:14.114Z"
 }
