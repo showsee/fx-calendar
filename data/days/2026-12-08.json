@@ -2,7 +2,7 @@
  "date": "2026-12-08",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261208.html",
- "fetched": "2026-12-07T19:58:42.627Z",
+ "fetched": "2026-12-08T07:22:39.852Z",
  "notes": [
   "-"
  ],
@@ -22,7 +22,7 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+0.8%",
+     "previous": "+3.1%",
      "actual": "1.4%"
     }
    ],
@@ -46,23 +46,27 @@
    "values": [
     {
      "forecast": "±0.0%",
-     "previous": "±0.0%"
+     "previous": "±0.0%",
+     "actual": "-0.2%"
     },
     {
      "forecast": "±0.0%",
-     "previous": "-0.1%"
+     "previous": "-0.1%",
+     "actual": "-0.8%"
     }
    ],
    "children": [
     {
      "title": "名目GDP【改定値】",
      "forecast": "+0.4%",
-     "previous": "+0.4%"
+     "previous": "+0.4%",
+     "actual": "+0.3%"
     },
     {
      "title": "GDPデフレーター【改定値】",
      "forecast": "+2.4%",
-     "previous": "+2.4%"
+     "previous": "+2.4%",
+     "actual": "+2.5%"
     }
    ],
    "links": [
@@ -92,8 +96,9 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-2099億",
-     "previous": "-1875億"
+     "forecast": "-2167億",
+     "previous": "-1875億",
+     "actual": "-5421億円"
     }
    ],
    "children": [],
@@ -115,8 +120,9 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+27686億",
-     "previous": "+23723億"
+     "forecast": "+27691億",
+     "previous": "+23723億",
+     "actual": "+19034億円"
     }
    ],
    "children": [],
@@ -139,14 +145,16 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-2"
+     "previous": "-2",
+     "actual": "-11"
     }
    ],
    "children": [
     {
      "title": "NAB企業信頼感指数",
      "forecast": "-",
-     "previous": "-15"
+     "previous": "-15",
+     "actual": "-19"
     }
    ],
    "links": [],
@@ -189,7 +197,8 @@
    "values": [
     {
      "forecast": "4.85%   据え置き",
-     "previous": "25bp  利上げ   4.85%"
+     "previous": "25bp  利上げ   4.85%",
+     "actual": "4.85%"
     }
    ],
    "children": [],
@@ -255,15 +264,17 @@
    "bg": null,
    "values": [
     {
-     "forecast": "45.7",
-     "previous": "46.1"
+     "forecast": "45.6",
+     "previous": "46.1",
+     "actual": "45.7"
     }
    ],
    "children": [
     {
      "title": "[先行き判断DI]",
-     "forecast": "46.2",
-     "previous": "46.5"
+     "forecast": "46.1",
+     "previous": "46.5",
+     "actual": "46.7"
     }
    ],
    "links": [],
@@ -284,12 +295,14 @@
    "bg": null,
    "values": [
     {
-     "forecast": "±0.0%",
-     "previous": "+0.7%"
+     "forecast": "-0.1%",
+     "previous": "+0.7%",
+     "actual": "-2.8%"
     },
     {
      "forecast": "+0.2%",
-     "previous": "+0.4%"
+     "previous": "+0.4%",
+     "actual": "-2.4%"
     }
    ],
    "children": [],
@@ -357,7 +370,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "98.1",
+     "forecast": "98.2",
      "previous": "97.8"
     }
    ],
@@ -378,7 +391,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+48.9億",
+     "forecast": "+49.0億",
      "previous": "+53.5億"
     }
    ],
@@ -406,7 +419,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "-1190億",
+     "forecast": "-1193億",
      "previous": "-1050億"
     }
    ],
@@ -438,14 +451,14 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "+4.2%",
+     "forecast": "+4.5%",
      "previous": "+3.6%"
     }
    ],
    "children": [
     {
      "title": "単位労働費用【改定値】",
-     "forecast": "-1.3%",
+     "forecast": "-1.4%",
      "previous": "-0.7%"
     }
    ],
@@ -489,5 +502,5 @@
    "memo": "390億ドル"
   }
  ],
- "resultsUpdated": "2026-12-07T23:21:03.974Z"
+ "resultsUpdated": "2026-12-08T07:22:39.856Z"
 }
