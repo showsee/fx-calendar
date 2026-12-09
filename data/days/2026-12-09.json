@@ -2,7 +2,7 @@
  "date": "2026-12-09",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261209.html",
- "fetched": "2026-12-08T18:52:56.696Z",
+ "fetched": "2026-12-09T06:19:14.159Z",
  "notes": [
   "-"
  ],
@@ -111,7 +111,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+42.5%"
+     "previous": "+42.5%",
+     "actual": "+46.2%"
     }
    ],
    "children": [],
@@ -131,7 +132,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+170億",
+     "forecast": "+164億",
      "previous": "+156億"
     }
    ],
@@ -231,7 +232,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "368万件",
+     "forecast": "365万件",
      "previous": "375万件"
     }
    ],
@@ -441,5 +442,5 @@
    "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-09T05:07:11.355Z"
+ "resultsUpdated": "2026-12-09T06:19:14.164Z"
 }
