@@ -22,11 +22,13 @@
    "values": [
     {
      "forecast": "+0.4%",
-     "previous": "+0.7%"
+     "previous": "+0.7%",
+     "actual": "0.6%"
     },
     {
      "forecast": "+7.2%",
-     "previous": "+7.1%"
+     "previous": "+7.1%",
+     "actual": "+7.7%"
     }
    ],
    "children": [],
@@ -53,14 +55,16 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+5.3"
+     "previous": "+5.3",
+     "actual": "5.3"
     }
    ],
    "children": [
     {
      "title": "第4四半期景況判断BSI[大企業製造業]",
      "forecast": "-",
-     "previous": "+7.6"
+     "previous": "+7.6",
+     "actual": "7.5"
     }
    ],
    "links": [],
@@ -82,7 +86,8 @@
    "values": [
     {
      "forecast": "-38%",
-     "previous": "-36%"
+     "previous": "-36%",
+     "actual": "-41%"
     }
    ],
    "children": [],
@@ -105,11 +110,13 @@
    "values": [
     {
      "forecast": "-0.5%",
-     "previous": "-0.5%"
+     "previous": "-0.5%",
+     "actual": "-0.5%"
     },
     {
      "forecast": "+2.6%",
-     "previous": "+2.6%"
+     "previous": "+2.6%",
+     "actual": "+2.6%"
     }
    ],
    "children": [],
@@ -366,5 +373,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-09T21:27:26.096Z"
+ "resultsUpdated": "2026-12-10T08:00:11.011Z"
 }

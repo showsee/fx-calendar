@@ -374,7 +374,8 @@
    "values": [
     {
      "forecast": "25bp   利上げ   4.25%",
-     "previous": "4.00%  据え置き"
+     "previous": "4.00%  据え置き",
+     "actual": "4.25%"
     }
    ],
    "children": [],
@@ -448,5 +449,5 @@
    "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-09T18:52:31.473Z"
+ "resultsUpdated": "2026-12-10T08:00:11.006Z"
 }
