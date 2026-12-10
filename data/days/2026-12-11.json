@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261211.html",
- "fetched": "2026-12-10T10:06:54.551Z",
+ "fetched": "2026-12-10T23:14:22.201Z",
  "notes": [
   "週末",
   "米国の連邦政府のつなぎ予算の失効期限(米国時間12月11日いっぱいで失効)"
@@ -23,7 +23,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "54.9"
+     "previous": "54.9",
+     "actual": "54.1"
     }
    ],
    "children": [],
@@ -43,7 +44,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-0.2%",
+     "forecast": "±0.0%",
      "previous": "+0.3%"
     },
     {
@@ -59,7 +60,7 @@
     },
     {
      "title": "製造業生産高[前月比/前年比]",
-     "forecast": "+3.9%",
+     "forecast": "+4.1%",
      "previous": "+4.4%"
     }
    ],
@@ -122,11 +123,11 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-207.00億",
+     "forecast": "-209.00億",
      "previous": "-222.91億"
     },
     {
-     "forecast": "-34.50億",
+     "forecast": "-34.65億",
      "previous": "-51.34億"
     }
    ],
@@ -160,7 +161,7 @@
    "children": [],
    "links": [],
    "labels": [
-    "前期比",
+    "前月比",
     "前年比"
    ]
   },
@@ -277,5 +278,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-10T10:06:54.553Z"
+ "resultsUpdated": "2026-12-10T23:14:22.205Z"
 }
