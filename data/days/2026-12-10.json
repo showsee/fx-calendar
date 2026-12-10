@@ -2,9 +2,11 @@
  "date": "2026-12-10",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261210.html",
- "fetched": "2026-12-09T21:27:26.092Z",
+ "fetched": "2026-12-10T10:06:54.521Z",
  "notes": [
-  "-"
+  "昨日に米国の金融政策の発表を消化",
+  "エヌビディアのフアンCEOが下院情報特別委員会で証言(非公開聴取、日本時間11日午前4時開始を予定)",
+  "明日11日に米国の連邦政府のつなぎ予算の失効期限(米国時間12月11日いっぱいで失効)"
  ],
  "events": [
   {
@@ -201,7 +203,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "19.3万件",
+     "forecast": "19.1万件",
      "previous": "18.1万件"
     }
    ],
@@ -233,7 +235,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "±0.0%",
+     "forecast": "-0.1%",
      "previous": "+0.4%"
     },
     {
@@ -373,5 +375,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-10T08:00:11.011Z"
+ "resultsUpdated": "2026-12-10T10:06:54.527Z"
 }
