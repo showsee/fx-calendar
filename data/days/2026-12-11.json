@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261211.html",
- "fetched": "2026-12-10T23:14:22.201Z",
+ "fetched": "2026-12-11T11:19:49.210Z",
  "notes": [
   "週末",
   "米国の連邦政府のつなぎ予算の失効期限(米国時間12月11日いっぱいで失効)"
@@ -45,23 +45,27 @@
    "values": [
     {
      "forecast": "±0.0%",
-     "previous": "+0.3%"
+     "previous": "+0.3%",
+     "actual": "+0.3%"
     },
     {
      "forecast": "+1.4%",
-     "previous": "+3.1%"
+     "previous": "+3.1%",
+     "actual": "+1.8%"
     }
    ],
    "children": [
     {
      "title": "製造業生産高[前月比/前年比]",
      "forecast": "-0.1%",
-     "previous": "+0.7%"
+     "previous": "+0.7%",
+     "actual": "-0.4%"
     },
     {
      "title": "製造業生産高[前月比/前年比]",
      "forecast": "+4.1%",
-     "previous": "+4.4%"
+     "previous": "+4.4%",
+     "actual": "+3.6%"
     }
    ],
    "links": [
@@ -92,7 +96,8 @@
    "values": [
     {
      "forecast": "+0.1%",
-     "previous": "+0.2%"
+     "previous": "+0.2%",
+     "actual": "0.0%"
     }
    ],
    "children": [],
@@ -124,11 +129,13 @@
    "values": [
     {
      "forecast": "-209.00億",
-     "previous": "-222.91億"
+     "previous": "-222.91億",
+     "actual": "-223.73億ポンド"
     },
     {
      "forecast": "-34.65億",
-     "previous": "-51.34億"
+     "previous": "-51.34億",
+     "actual": "-54.27億ポンド"
     }
    ],
    "children": [],
@@ -151,11 +158,13 @@
    "values": [
     {
      "forecast": "-0.7%",
-     "previous": "-0.7%"
+     "previous": "-0.7%",
+     "actual": "-0.7%"
     },
     {
      "forecast": "+2.9%",
-     "previous": "+2.9%"
+     "previous": "+2.9%",
+     "actual": "+2.8%"
     }
    ],
    "children": [],
@@ -278,5 +287,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-10T23:14:22.205Z"
+ "resultsUpdated": "2026-12-11T11:19:49.212Z"
 }
