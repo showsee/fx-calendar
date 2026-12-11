@@ -204,7 +204,8 @@
    "values": [
     {
      "forecast": "19.1万件",
-     "previous": "18.1万件"
+     "previous": "18.1万件",
+     "actual": "19.3万件"
     }
    ],
    "children": [],
@@ -236,11 +237,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+0.4%"
+     "previous": "+0.4%",
+     "actual": "-0.1%"
     },
     {
      "forecast": "+3.7%",
-     "previous": "-"
+     "previous": "-",
+     "actual": "+3.7%"
     }
    ],
    "children": [
@@ -251,12 +254,14 @@
      "labels": [
       "前月比",
       "前年比"
-     ]
+     ],
+     "actual": "+0.2%"
     },
     {
      "title": "消費者物価指数【コア】(前年比)",
      "forecast": "+2.9%",
-     "previous": "-"
+     "previous": "-",
+     "actual": "-0.1%"
     }
    ],
    "links": [
@@ -338,7 +343,8 @@
    "values": [
     {
      "forecast": "-2500億",
-     "previous": "-4041億"
+     "previous": "-4041億",
+     "actual": "-1826億USD"
     }
    ],
    "children": [],
@@ -368,12 +374,13 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "54.9"
+     "previous": "54.9",
+     "actual": "54.1"
     }
    ],
    "children": [],
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-10T10:06:54.527Z"
+ "resultsUpdated": "2026-12-11T01:23:12.745Z"
 }

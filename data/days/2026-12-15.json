@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-15",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-15-10:30-0",
+   "time": "10:30",
+   "at": "2026-12-15T10:30:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)新築住宅販売価格 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-NHSP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-0.15%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.5pips"
+  },
+  {
+   "id": "2026-12-15-11:00-1",
+   "time": "11:00",
+   "at": "2026-12-15T11:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)小売売上高 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-RS",
+   "values": [
+    {
+     "forecast": "0.9%",
+     "previous": "0.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.3pips"
+  },
+  {
+   "id": "2026-12-15-11:00-2",
+   "time": "11:00",
+   "at": "2026-12-15T11:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)小売売上高 11月 [年初来・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-RS",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "1.0%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.3pips"
+  },
+  {
+   "id": "2026-12-15-11:00-3",
+   "time": "11:00",
+   "at": "2026-12-15T11:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)鉱工業生産指数 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-IP",
+   "values": [
+    {
+     "forecast": "5.2%",
+     "previous": "4.8%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.3pips"
+  },
+  {
+   "id": "2026-12-15-11:00-4",
+   "time": "11:00",
+   "at": "2026-12-15T11:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)鉱工業生産指数 11月 [年初来・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-IP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "5.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.3pips"
+  },
+  {
+   "id": "2026-12-15-16:00-5",
+   "time": "16:00",
+   "at": "2026-12-15T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)ILO失業率 10月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-ILO",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "4.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-5.9pips"
+  },
+  {
+   "id": "2026-12-15-16:00-6",
+   "time": "16:00",
+   "at": "2026-12-15T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)雇用統計 11月 [失業率]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-UER",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "4.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-5.9pips"
+  },
+  {
+   "id": "2026-12-15-16:00-7",
+   "time": "16:00",
+   "at": "2026-12-15T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)雇用統計 11月 [失業保険申請件数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-UER",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "3.32万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-5.9pips"
+  },
+  {
+   "id": "2026-12-15-17:00-8",
+   "time": "17:00",
+   "at": "2026-12-15T17:00:00+09:00",
+   "country": "南ア",
+   "currency": "ZAR",
+   "title": "南ア)消費者物価指数 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "ZA-CPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-9.3pips"
+  },
+  {
+   "id": "2026-12-15-17:00-9",
+   "time": "17:00",
+   "at": "2026-12-15T17:00:00+09:00",
+   "country": "南ア",
+   "currency": "ZAR",
+   "title": "南ア)消費者物価指数 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "ZA-CPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "5.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-9.3pips"
+  },
+  {
+   "id": "2026-12-15-19:00-10",
+   "time": "19:00",
+   "at": "2026-12-15T19:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "title": "独)ZEW景況感指数 12月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "DE-ZEW",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "35.6",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.5pips"
+  },
+  {
+   "id": "2026-12-15-19:00-11",
+   "time": "19:00",
+   "at": "2026-12-15T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)ZEW景況感指数 12月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-ZEW",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "26.5",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.5pips"
+  },
+  {
+   "id": "2026-12-15-19:00-12",
+   "time": "19:00",
+   "at": "2026-12-15T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)鉱工業生産指数 10月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-IP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.5pips"
+  },
+  {
+   "id": "2026-12-15-19:00-13",
+   "time": "19:00",
+   "at": "2026-12-15T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)鉱工業生産指数 10月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-IP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-1.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.5pips"
+  },
+  {
+   "id": "2026-12-15-22:15-14",
+   "time": "22:15",
+   "at": "2026-12-15T22:15:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "title": "加)住宅着工件数 11月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CA-HS",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "24.46万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.5pips"
+  },
+  {
+   "id": "2026-12-15-22:30-15",
+   "time": "22:30",
+   "at": "2026-12-15T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)ニューヨーク連銀製造業景気指数 12月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-ESMS",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "7.8",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-15-22:30-16",
+   "time": "22:30",
+   "at": "2026-12-15T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)生産者物価指数（PPI） 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PPI",
+   "values": [
+    {
+     "forecast": "-0.3%",
+     "previous": "0.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-0.6pips"
+  },
+  {
+   "id": "2026-12-15-22:30-17",
+   "time": "22:30",
+   "at": "2026-12-15T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)生産者物価指数（PPI） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PPI",
+   "values": [
+    {
+     "forecast": "5.8%",
+     "previous": "6.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-0.6pips"
+  },
+  {
+   "id": "2026-12-15-22:30-18",
+   "time": "22:30",
+   "at": "2026-12-15T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)生産者物価指数（PPI） 11月 [食品・エネルギー除くコア・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PPI",
+   "values": [
+    {
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-0.6pips"
+  },
+  {
+   "id": "2026-12-15-22:30-19",
+   "time": "22:30",
+   "at": "2026-12-15T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)生産者物価指数（PPI） 11月 [食品・エネルギー除くコア・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PPI",
+   "values": [
+    {
+     "forecast": "5.0%",
+     "previous": "5.0%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-0.6pips"
+  },
+  {
+   "id": "2026-12-15-30:00-20",
+   "time": "30:00",
+   "at": "2026-12-16T06:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)対米証券投資 10月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-TIC",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "1553億ドル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.0pips"
+  }
+ ]
+}
