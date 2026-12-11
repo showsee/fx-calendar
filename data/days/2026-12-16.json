@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-16",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-16-08:50-0",
+   "time": "08:50",
+   "at": "2026-12-16T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)通関ベース貿易収支 11月 [通関ベース貿易収支]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-TTB",
+   "values": [
+    {
+     "forecast": "-5500億円",
+     "previous": "-4765億円",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.7pips"
+  },
+  {
+   "id": "2026-12-16-08:50-1",
+   "time": "08:50",
+   "at": "2026-12-16T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)機械受注 10月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-MO",
+   "values": [
+    {
+     "forecast": "1.1%",
+     "previous": "-0.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-16-08:50-2",
+   "time": "08:50",
+   "at": "2026-12-16T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)機械受注 10月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-MO",
+   "values": [
+    {
+     "forecast": "8.5%",
+     "previous": "13.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-16-16:00-3",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)消費者物価指数（CPI） 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-CPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-4",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)消費者物価指数（CPI） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-CPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "3.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-5",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)小売物価指数（RPI） 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-RPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-6",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)小売物価指数（RPI） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-RPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "4.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-7",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)小売物価指数（RPI） 11月 [前年比・除くモーゲージ利払い]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-RPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "4.1%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-8",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)生産者物価指数（PPI） 11月 [仕入・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-PPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "2.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-9",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)生産者物価指数（PPI） 11月 [仕入・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-PPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "10.8%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-10",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)生産者物価指数（PPI） 11月 [出荷・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-PPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "0.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-16:00-11",
+   "time": "16:00",
+   "at": "2026-12-16T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)生産者物価指数（PPI） 11月 [出荷・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-PPI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "5.1%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.8pips"
+  },
+  {
+   "id": "2026-12-16-18:00-12",
+   "time": "18:00",
+   "at": "2026-12-16T18:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)製造業PMI（購買担当者景気指数・速報値） 12月 [ユーロ圏製造業PMI]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-PMIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "53.0",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.9pips"
+  },
+  {
+   "id": "2026-12-16-18:00-13",
+   "time": "18:00",
+   "at": "2026-12-16T18:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)サービス業PMI（購買担当者景気指数・速報値） 12月 [ユーロ圏サービス業PMI（購買担当者指数）]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-SPMIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "51.4",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.9pips"
+  },
+  {
+   "id": "2026-12-16-22:30-14",
+   "time": "22:30",
+   "at": "2026-12-16T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)小売売上高 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-RS",
+   "values": [
+    {
+     "forecast": "0.0%",
+     "previous": "0.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+8.4pips"
+  },
+  {
+   "id": "2026-12-16-22:30-15",
+   "time": "22:30",
+   "at": "2026-12-16T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)小売売上高 11月 [自動車除くコア・前月比]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-RS",
+   "values": [
+    {
+     "forecast": "-0.1%",
+     "previous": "0.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+8.4pips"
+  },
+  {
+   "id": "2026-12-16-23:15-16",
+   "time": "23:15",
+   "at": "2026-12-16T23:15:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)鉱工業生産指数 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IP",
+   "values": [
+    {
+     "forecast": "0.0%",
+     "previous": "-0.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.7pips"
+  },
+  {
+   "id": "2026-12-16-23:15-17",
+   "time": "23:15",
+   "at": "2026-12-16T23:15:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)鉱工業生産指数 11月 [設備稼働率]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IP",
+   "values": [
+    {
+     "forecast": "76.7%",
+     "previous": "76.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.7pips"
+  },
+  {
+   "id": "2026-12-16-23:45-18",
+   "time": "23:45",
+   "at": "2026-12-16T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [製造業PMI・速報値]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "53.8",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.9pips"
+  },
+  {
+   "id": "2026-12-16-23:45-19",
+   "time": "23:45",
+   "at": "2026-12-16T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [非製造業PMI・速報値]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "53.8",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.9pips"
+  },
+  {
+   "id": "2026-12-16-23:45-20",
+   "time": "23:45",
+   "at": "2026-12-16T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [コンポジットPMI・速報値]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "53.7",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+5.9pips"
+  },
+  {
+   "id": "2026-12-16-24:30-21",
+   "time": "24:30",
+   "at": "2026-12-17T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/05 - 12/11 [原油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "236.1万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-16-24:30-22",
+   "time": "24:30",
+   "at": "2026-12-17T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/05 - 12/11 [ガソリン在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "441.5万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-16-24:30-23",
+   "time": "24:30",
+   "at": "2026-12-17T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/05 - 12/11 [留出油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "589.4万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-1.3pips"
+  },
+  {
+   "id": "2026-12-16-30:45-24",
+   "time": "30:45",
+   "at": "2026-12-17T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "title": "NZ)実質ＧＤＰ 第3四半期 [前期比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "NZ-GDP",
+   "values": [
+    {
+     "forecast": "0.5%",
+     "previous": "0.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips"
+  },
+  {
+   "id": "2026-12-16-30:45-25",
+   "time": "30:45",
+   "at": "2026-12-17T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "title": "NZ)実質ＧＤＰ 第3四半期 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "NZ-GDP",
+   "values": [
+    {
+     "forecast": "2.1%",
+     "previous": "2.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips"
+  }
+ ]
+}
