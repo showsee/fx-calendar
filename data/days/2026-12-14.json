@@ -1,8 +1,10 @@
 {
  "date": "2026-12-14",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261214.html",
+ "fetched": "2026-12-13T09:24:20.072Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "週明け"
  ],
  "events": [
   {
@@ -11,206 +13,224 @@
    "at": "2026-12-14T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)日銀短観 第4四半期 [大企業製造業・業況判断]",
-   "rank": null,
-   "mkImportance": 4,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TMB",
+   "flag": "日本",
+   "title": "日)第4四半期日銀短観",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "policy",
+   "bg": null,
    "values": [
     {
-     "forecast": "26",
-     "previous": "24",
-     "actual": ""
+     "forecast": "+26",
+     "previous": "+24"
+    }
+   ],
+   "children": [
+    {
+     "title": "[大企業製造業先行き]",
+     "forecast": "+23",
+     "previous": "+21"
+    },
+    {
+     "title": "[大企業非製造業業況判断]",
+     "forecast": "+35",
+     "previous": "+35"
+    },
+    {
+     "title": "[大企業非製造業先行き]",
+     "forecast": "+29",
+     "previous": "+30"
+    },
+    {
+     "title": "[設備投資計画]",
+     "forecast": "+11.5%",
+     "previous": "+11.3%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat61/"
+    }
+   ],
+   "labels": [
+    "大企業製造業業況判断"
+   ],
+   "prevMove": "+8.6pips",
+   "mkCode": "JP-TMB"
+  },
+  {
+   "id": "2026-12-14-09:01-1",
+   "time": "09:01",
+   "at": "2026-12-14T09:01:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)ライトムーブ住宅価格",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-1.8%"
+    },
+    {
+     "forecast": "-",
+     "previous": "-0.2%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+8.6pips"
-  },
-  {
-   "id": "2026-12-14-08:50-1",
-   "time": "08:50",
-   "at": "2026-12-14T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)日銀短観 第4四半期 [大企業製造業・先行き]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TMB",
-   "values": [
-    {
-     "forecast": "23",
-     "previous": "21",
-     "actual": ""
-    }
+   "labels": [
+    "前月比",
+    "前年比"
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.6pips"
+   "prevMove": "-6.5pips",
+   "mkCode": "GB-RMHP"
   },
   {
-   "id": "2026-12-14-08:50-2",
-   "time": "08:50",
-   "at": "2026-12-14T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)日銀短観 第4四半期 [大企業非製造業・業況判断]",
-   "rank": null,
-   "mkImportance": 4,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TMB",
-   "values": [
-    {
-     "forecast": "35",
-     "previous": "35",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.6pips"
-  },
-  {
-   "id": "2026-12-14-08:50-3",
-   "time": "08:50",
-   "at": "2026-12-14T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)日銀短観 第4四半期 [大企業非製造業・先行き]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TMB",
-   "values": [
-    {
-     "forecast": "31",
-     "previous": "30",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.6pips"
-  },
-  {
-   "id": "2026-12-14-08:50-4",
-   "time": "08:50",
-   "at": "2026-12-14T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)日銀短観 第4四半期 [大企業全産業・設備投資]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TMB",
-   "values": [
-    {
-     "forecast": "11.4%",
-     "previous": "11.3%",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.6pips"
-  },
-  {
-   "id": "2026-12-14-13:30-5",
+   "id": "2026-12-14-13:30-2",
    "time": "13:30",
    "at": "2026-12-14T13:30:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)鉱工業生産（確報値） 10月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)鉱工業生産【確報値】",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-IPF",
+   "bg": null,
    "values": [
+    {
+     "forecast": "-1.6%",
+     "previous": "-1.6%"
+    },
     {
      "forecast": "-1.1%",
-     "previous": "-1.1%",
-     "actual": ""
+     "previous": "-1.1%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+2.7pips"
-  },
-  {
-   "id": "2026-12-14-13:30-6",
-   "time": "13:30",
-   "at": "2026-12-14T13:30:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)鉱工業生産（確報値） 10月 [設備稼働率・前月比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-IPF",
-   "values": [
-    {
-     "forecast": "",
-     "previous": "1.6%",
-     "actual": ""
-    }
+   "labels": [
+    "前月比",
+    "前年比"
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+2.7pips"
+   "prevMove": "+2.7pips",
+   "mkCode": "JP-IPF"
   },
   {
-   "id": "2026-12-14-22:30-7",
+   "id": "2026-12-14-22:30-3",
    "time": "22:30",
    "at": "2026-12-14T22:30:00+09:00",
    "country": "加",
    "currency": "CAD",
-   "title": "加)消費者物価指数（CPI） 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "カナダ",
+   "title": "加)消費者物価指数[前月比/前年比]",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CA-CPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "-0.5%",
-     "previous": "0.2%",
-     "actual": ""
+     "forecast": "-0.4%",
+     "previous": "+0.2%"
+    },
+    {
+     "forecast": "+2.6%",
+     "previous": "+3.1%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "-1.3pips"
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/cat782/"
+    }
+   ],
+   "prevMove": "-1.3pips",
+   "mkCode": "CA-CPI"
   },
   {
-   "id": "2026-12-14-22:30-8",
+   "id": "2026-12-14-22:30-4",
    "time": "22:30",
    "at": "2026-12-14T22:30:00+09:00",
    "country": "加",
    "currency": "CAD",
-   "title": "加)消費者物価指数（CPI） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "カナダ",
+   "title": "加)製造業出荷",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CA-CPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "2.6%",
-     "previous": "3.1%",
-     "actual": ""
+     "forecast": "+2.2%",
+     "previous": "±0.0%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "-0.6pips",
+   "mkCode": "CA-CMO"
+  },
+  {
+   "id": "2026-12-14-22:30-5",
+   "time": "22:30",
+   "at": "2026-12-14T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ムサレム：セントルイス連銀総裁の発言(投票権なし)",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-14-22:30-6",
+   "time": "22:30",
+   "at": "2026-12-14T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-14-31:30-7",
+   "time": "31:30",
+   "at": "2026-12-15T07:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)ケントRBA総裁補佐の発言",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-13T09:24:20.077Z"
 }

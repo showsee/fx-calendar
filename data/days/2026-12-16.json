@@ -1,55 +1,57 @@
 {
  "date": "2026-12-16",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261216.html",
+ "fetched": "2026-12-13T09:24:20.102Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "-"
  ],
  "events": [
   {
-   "id": "2026-12-16-08:50-0",
-   "time": "08:50",
-   "at": "2026-12-16T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)通関ベース貿易収支 11月 [通関ベース貿易収支]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-06:45-0",
+   "time": "06:45",
+   "at": "2026-12-16T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)第3四半期経常収支",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-TTB",
+   "bg": null,
    "values": [
     {
-     "forecast": "-5500億円",
-     "previous": "-4765億円",
-     "actual": ""
+     "forecast": "-95.00億",
+     "previous": "-16.70億"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+2.7pips"
+   "prevMove": "+3.3pips",
+   "mkCode": "NZ-BOP"
   },
   {
-   "id": "2026-12-16-08:50-1",
-   "time": "08:50",
-   "at": "2026-12-16T08:50:00+09:00",
-   "country": "日",
-   "currency": "JPY",
-   "title": "日)機械受注 10月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-08:30-1",
+   "time": "08:30",
+   "at": "2026-12-16T08:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)ウエストパック景気先行指数",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-MO",
+   "bg": null,
    "values": [
     {
-     "forecast": "1.1%",
-     "previous": "-0.3%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "-0.03%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "-7.7pips",
+   "mkCode": "AU-ALI"
   },
   {
    "id": "2026-12-16-08:50-2",
@@ -57,68 +59,76 @@
    "at": "2026-12-16T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)機械受注 10月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)貿易収支(通関ベース)",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-MO",
+   "bg": null,
    "values": [
     {
-     "forecast": "8.5%",
-     "previous": "13.4%",
-     "actual": ""
+     "forecast": "-6201億",
+     "previous": "-4765億"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "+2.7pips",
+   "mkCode": "JP-TTB"
   },
   {
-   "id": "2026-12-16-16:00-3",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)消費者物価指数（CPI） 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-08:50-3",
+   "time": "08:50",
+   "at": "2026-12-16T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)機械受注",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-CPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "0.5%",
-     "actual": ""
+     "forecast": "+1.3%",
+     "previous": "-0.3%"
+    },
+    {
+     "forecast": "+9.5%",
+     "previous": "+13.4%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+1.8pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "-1.3pips",
+   "mkCode": "JP-MO"
   },
   {
-   "id": "2026-12-16-16:00-4",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)消費者物価指数（CPI） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 4,
+   "id": "2026-12-16-13:30-4",
+   "time": "13:30",
+   "at": "2026-12-16T13:30:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)第三次産業活動指数",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-CPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "3.6%",
-     "actual": ""
+     "forecast": "+0.7%",
+     "previous": "-0.5%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+1.8pips"
+   "prevMove": "+6.4pips",
+   "mkCode": "JP-TIAI"
   },
   {
    "id": "2026-12-16-16:00-5",
@@ -126,22 +136,41 @@
    "at": "2026-12-16T16:00:00+09:00",
    "country": "英",
    "currency": "GBP",
-   "title": "英)小売物価指数（RPI） 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "英国",
+   "title": "英)消費者物価指数[前月比/前年比]",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-RPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "0.6%",
-     "actual": ""
+     "forecast": "-0.1%",
+     "previous": "+0.5%"
+    },
+    {
+     "forecast": "+3.7%",
+     "previous": "+3.6%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "children": [
+    {
+     "title": "消費者物価指数【コア】[前年比]",
+     "forecast": "+2.9%",
+     "previous": "+2.8%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat743/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat461/"
+    }
+   ],
+   "prevMove": "+1.8pips",
+   "mkCode": "GB-CPI"
   },
   {
    "id": "2026-12-16-16:00-6",
@@ -149,22 +178,35 @@
    "at": "2026-12-16T16:00:00+09:00",
    "country": "英",
    "currency": "GBP",
-   "title": "英)小売物価指数（RPI） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "英国",
+   "title": "英)生産者物価指数[前月比/前年比]",
+   "rank": "○",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-RPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "4.2%",
-     "actual": ""
+     "forecast": "-0.1%",
+     "previous": "+0.5%"
+    },
+    {
+     "forecast": "+5.0%",
+     "previous": "+5.1%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat750/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat404/"
+    }
+   ],
+   "prevMove": "+1.8pips",
+   "mkCode": "GB-PPI"
   },
   {
    "id": "2026-12-16-16:00-7",
@@ -172,114 +214,147 @@
    "at": "2026-12-16T16:00:00+09:00",
    "country": "英",
    "currency": "GBP",
-   "title": "英)小売物価指数（RPI） 11月 [前年比・除くモーゲージ利払い]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "英国",
+   "title": "英)小売物価指数[前月比/前年比]",
+   "rank": "○",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-RPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "4.1%",
-     "actual": ""
+     "forecast": "-0.2%",
+     "previous": "+0.6%"
+    },
+    {
+     "forecast": "+4.4%",
+     "previous": "+4.2%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "children": [
+    {
+     "title": "小売物価指数【コア】[前年比]",
+     "forecast": "-",
+     "previous": "+4.1%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat985/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat986/"
+    }
+   ],
+   "prevMove": "+1.8pips",
+   "mkCode": "GB-RPI"
   },
   {
-   "id": "2026-12-16-16:00-8",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)生産者物価指数（PPI） 11月 [仕入・前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-17:15-8",
+   "time": "17:15",
+   "at": "2026-12-16T17:15:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)製造業PMI【速報値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-PPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "2.2%",
-     "actual": ""
+     "forecast": "47.5",
+     "previous": "47.6"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "links": []
   },
   {
-   "id": "2026-12-16-16:00-9",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)生産者物価指数（PPI） 11月 [仕入・前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-17:15-9",
+   "time": "17:15",
+   "at": "2026-12-16T17:15:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)非製造業PMI【速報値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-PPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "10.8%",
-     "actual": ""
+     "forecast": "47.7",
+     "previous": "47.7"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "links": []
   },
   {
-   "id": "2026-12-16-16:00-10",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)生産者物価指数（PPI） 11月 [出荷・前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-17:30-10",
+   "time": "17:30",
+   "at": "2026-12-16T17:30:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)製造業PMI【速報値】",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-PPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "0.4%",
-     "actual": ""
+     "forecast": "54.8",
+     "previous": "55.1"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/pmi/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/pmi_3/"
+    }
+   ],
+   "prevMove": "+4.5pips",
+   "mkCode": "DE-PMIP"
   },
   {
-   "id": "2026-12-16-16:00-11",
-   "time": "16:00",
-   "at": "2026-12-16T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)生産者物価指数（PPI） 11月 [出荷・前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-16-17:30-11",
+   "time": "17:30",
+   "at": "2026-12-16T17:30:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)非製造業PMI【速報値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-PPI",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "5.1%",
-     "actual": ""
+     "forecast": "54.5",
+     "previous": "55.1"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.8pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/pmi_1/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/pmi_2/"
+    }
+   ],
+   "prevMove": "+4.5pips",
+   "mkCode": "DE-SPMIP"
   },
   {
    "id": "2026-12-16-18:00-12",
@@ -287,22 +362,31 @@
    "at": "2026-12-16T18:00:00+09:00",
    "country": "欧",
    "currency": "EUR",
-   "title": "欧)製造業PMI（購買担当者景気指数・速報値） 12月 [ユーロ圏製造業PMI]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "ユーロ圏",
+   "title": "欧)製造業PMI【速報値】",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "EU-PMIP",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "53.0",
-     "actual": ""
+     "forecast": "52.9",
+     "previous": "53.0"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.9pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/pmi_2/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/pmi/"
+    }
+   ],
+   "prevMove": "+1.9pips",
+   "mkCode": "EU-PMIP"
   },
   {
    "id": "2026-12-16-18:00-13",
@@ -310,298 +394,419 @@
    "at": "2026-12-16T18:00:00+09:00",
    "country": "欧",
    "currency": "EUR",
-   "title": "欧)サービス業PMI（購買担当者景気指数・速報値） 12月 [ユーロ圏サービス業PMI（購買担当者指数）]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "ユーロ圏",
+   "title": "欧)非製造業PMI【速報値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "EU-SPMIP",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "51.4",
-     "actual": ""
+     "forecast": "51.5",
+     "previous": "51.4"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/pmi_3/"
+    },
+    {
+     "pair": "ユーロ円",
+     "url": "https://eurjpy.fxrec.com/pmi_1/"
+    }
+   ],
+   "prevMove": "+1.9pips",
+   "mkCode": "EU-SPMIP"
+  },
+  {
+   "id": "2026-12-16-18:30-14",
+   "time": "18:30",
+   "at": "2026-12-16T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)製造業PMI【速報値】",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "52.8",
+     "previous": "53.0"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/pmi_2/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/pmi/"
+    }
+   ],
+   "prevMove": "-2.9pips",
+   "mkCode": "GB-PMIP"
+  },
+  {
+   "id": "2026-12-16-18:30-15",
+   "time": "18:30",
+   "at": "2026-12-16T18:30:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)非製造業PMI【速報値】",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "52.9",
+     "previous": "53.3"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/pmi/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/pmi_1/"
+    }
+   ],
+   "prevMove": "-2.9pips",
+   "mkCode": "GB-SPMIP"
+  },
+  {
+   "id": "2026-12-16-19:30-16",
+   "time": "19:30",
+   "at": "2026-12-16T19:30:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "flag": "ユーロ圏",
+   "title": "欧)貿易収支",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-96億",
+     "previous": "-103億"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-16-21:00-17",
+   "time": "21:00",
+   "at": "2026-12-16T21:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)MBA住宅ローン申請指数",
+   "rank": "C",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-0.8%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+1.9pips"
+   "prevMove": "-2.7pips",
+   "mkCode": "US-WMAS"
   },
   {
-   "id": "2026-12-16-22:30-14",
+   "id": "2026-12-16-22:30-18",
    "time": "22:30",
    "at": "2026-12-16T22:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)小売売上高 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 5,
+   "flag": "米国",
+   "title": "米)小売売上高",
+   "rank": "S",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-RS",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "0.0%",
-     "previous": "0.2%",
-     "actual": ""
+     "forecast": "±0.0%",
+     "previous": "+0.2%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.4pips"
-  },
-  {
-   "id": "2026-12-16-22:30-15",
-   "time": "22:30",
-   "at": "2026-12-16T22:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)小売売上高 11月 [自動車除くコア・前月比]",
-   "rank": null,
-   "mkImportance": 5,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-RS",
-   "values": [
+   "children": [
     {
+     "title": "小売売上高【除自動車】",
      "forecast": "-0.1%",
-     "previous": "0.6%",
-     "actual": ""
+     "previous": "+0.6%"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.4pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat15/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat72/"
+    }
+   ],
+   "prevMove": "+8.4pips",
+   "mkCode": "US-RS"
   },
   {
-   "id": "2026-12-16-23:15-16",
+   "id": "2026-12-16-23:00-19",
+   "time": "23:00",
+   "at": "2026-12-16T23:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ボウマンFRB副議長の発言(投票権あり)",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-16-23:15-20",
    "time": "23:15",
    "at": "2026-12-16T23:15:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)鉱工業生産指数 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)鉱工業生産",
+   "rank": "A",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "0.0%",
-     "previous": "-0.4%",
-     "actual": ""
+     "forecast": "+0.1%",
+     "previous": "-0.4%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.7pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat13/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat77/"
+    }
+   ],
+   "prevMove": "+1.7pips",
+   "mkCode": "US-IP"
   },
   {
-   "id": "2026-12-16-23:15-17",
+   "id": "2026-12-16-23:15-21",
    "time": "23:15",
    "at": "2026-12-16T23:15:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)鉱工業生産指数 11月 [設備稼働率]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)設備稼働率",
+   "rank": "B",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "76.7%",
-     "previous": "76.4%",
-     "actual": ""
+     "forecast": "76.8%",
+     "previous": "76.4%   (76.8%)"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.7pips"
+   "links": []
   },
   {
-   "id": "2026-12-16-23:45-18",
+   "id": "2026-12-16-23:45-22",
    "time": "23:45",
    "at": "2026-12-16T23:45:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [製造業PMI・速報値]",
-   "rank": null,
-   "mkImportance": 5,
+   "flag": "米国",
+   "title": "米)製造業PMI【速報値】",
+   "rank": "AA",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "53.8",
-     "actual": ""
+     "forecast": "54.0",
+     "previous": "53.8"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+5.9pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/pmi1/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/pmi/"
+    }
+   ],
+   "prevMove": "+5.9pips",
+   "mkCode": "US-PMIP"
   },
   {
-   "id": "2026-12-16-23:45-19",
+   "id": "2026-12-16-23:45-23",
    "time": "23:45",
    "at": "2026-12-16T23:45:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [非製造業PMI・速報値]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)非製造業PMI【速報値】",
+   "rank": "A",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "53.8",
-     "actual": ""
+     "forecast": "54.5",
+     "previous": "53.8"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+5.9pips"
+   "links": []
   },
   {
-   "id": "2026-12-16-23:45-20",
-   "time": "23:45",
-   "at": "2026-12-16T23:45:00+09:00",
+   "id": "2026-12-16-24:00-24",
+   "time": "24:00",
+   "at": "2026-12-17T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)PMI（購買担当者景気指数・速報値） 12月 [コンポジットPMI・速報値]",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)企業在庫",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-PMIP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "53.7",
-     "actual": ""
+     "forecast": "+0.7%",
+     "previous": "+0.5%"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat36/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1949/"
+    }
+   ],
+   "prevMove": "-0.9pips",
+   "mkCode": "US-MTI"
+  },
+  {
+   "id": "2026-12-16-24:00-25",
+   "time": "24:00",
+   "at": "2026-12-17T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)NAHB住宅市場指数",
+   "rank": "C",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "27",
+     "previous": "25"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+5.9pips"
+   "prevMove": "-0.9pips",
+   "mkCode": "US-NAHB"
   },
   {
-   "id": "2026-12-16-24:30-21",
+   "id": "2026-12-16-24:30-26",
    "time": "24:30",
    "at": "2026-12-17T00:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)週間石油在庫統計 12/05 - 12/11 [原油在庫・前週比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)週間原油在庫",
+   "rank": "BB",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-COI",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "236.1万バレル",
-     "actual": ""
+     "forecast": "-",
+     "previous": "+2361"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "-1.3pips"
-  },
-  {
-   "id": "2026-12-16-24:30-22",
-   "time": "24:30",
-   "at": "2026-12-17T00:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)週間石油在庫統計 12/05 - 12/11 [ガソリン在庫・前週比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-COI",
-   "values": [
+   "links": [
     {
-     "forecast": "",
-     "previous": "441.5万バレル",
-     "actual": ""
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat132/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat138/"
     }
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "-1.3pips"
+   "prevMove": "-1.3pips",
+   "mkCode": "US-COI"
   },
   {
-   "id": "2026-12-16-24:30-23",
-   "time": "24:30",
-   "at": "2026-12-17T00:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)週間石油在庫統計 12/05 - 12/11 [留出油在庫・前週比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-COI",
-   "values": [
-    {
-     "forecast": "",
-     "previous": "589.4万バレル",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "-1.3pips"
-  },
-  {
-   "id": "2026-12-16-30:45-24",
+   "id": "2026-12-16-30:45-27",
    "time": "30:45",
    "at": "2026-12-17T06:45:00+09:00",
    "country": "NZ",
    "currency": "NZD",
-   "title": "NZ)実質ＧＤＰ 第3四半期 [前期比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "ニュージーランド",
+   "title": "NZ)第3四半期GDP",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "NZ-GDP",
+   "bg": null,
    "values": [
     {
-     "forecast": "0.5%",
-     "previous": "0.2%",
-     "actual": ""
+     "forecast": "+0.5%",
+     "previous": "+0.2%"
+    },
+    {
+     "forecast": "+2.1%",
+     "previous": "+2.6%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+3.4pips"
-  },
-  {
-   "id": "2026-12-16-30:45-25",
-   "time": "30:45",
-   "at": "2026-12-17T06:45:00+09:00",
-   "country": "NZ",
-   "currency": "NZD",
-   "title": "NZ)実質ＧＤＰ 第3四半期 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "NZ-GDP",
-   "values": [
-    {
-     "forecast": "2.1%",
-     "previous": "2.6%",
-     "actual": ""
-    }
+   "labels": [
+    "前期比",
+    "前年比"
    ],
-   "children": [],
-   "links": [],
-   "prevMove": "+3.4pips"
+   "prevMove": "+3.4pips",
+   "mkCode": "NZ-GDP"
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-13T09:24:20.109Z"
 }
