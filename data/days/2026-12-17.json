@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-17",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-17-09:30-0",
+   "time": "09:30",
+   "at": "2026-12-17T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)雇用統計 11月 [雇用者数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-UER",
+   "values": [
+    {
+     "forecast": "0.00万人",
+     "previous": "-4.35万人",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.7pips"
+  },
+  {
+   "id": "2026-12-17-09:30-1",
+   "time": "09:30",
+   "at": "2026-12-17T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)雇用統計 11月 [失業率]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-UER",
+   "values": [
+    {
+     "forecast": "4.9%",
+     "previous": "4.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.7pips"
+  },
+  {
+   "id": "2026-12-17-09:30-2",
+   "time": "09:30",
+   "at": "2026-12-17T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)雇用統計 11月 [正規雇用者数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-UER",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-0.29万人",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.7pips"
+  },
+  {
+   "id": "2026-12-17-09:30-3",
+   "time": "09:30",
+   "at": "2026-12-17T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)雇用統計 11月 [非常勤雇用雇用者数・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-UER",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-4.06万人",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.7pips"
+  },
+  {
+   "id": "2026-12-17-18:00-4",
+   "time": "18:00",
+   "at": "2026-12-17T18:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "title": "独)Ifo景況感指数 12月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "DE-IFO",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "90.6",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.1pips"
+  },
+  {
+   "id": "2026-12-17-21:00-5",
+   "time": "21:00",
+   "at": "2026-12-17T21:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)英中銀政策金利 12月",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-BOE",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "4.00%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.3pips"
+  },
+  {
+   "id": "2026-12-17-22:15-6",
+   "time": "22:15",
+   "at": "2026-12-17T22:15:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)ECB政策金利 12月 [ECB政策金利]",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-ECB",
+   "values": [
+    {
+     "forecast": "2.90%",
+     "previous": "2.65%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.5pips"
+  },
+  {
+   "id": "2026-12-17-22:15-7",
+   "time": "22:15",
+   "at": "2026-12-17T22:15:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)ECB政策金利 12月 [ECB預金ファシリティ・レート]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-ECB",
+   "values": [
+    {
+     "forecast": "2.75%",
+     "previous": "2.50%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.5pips"
+  },
+  {
+   "id": "2026-12-17-22:15-8",
+   "time": "22:15",
+   "at": "2026-12-17T22:15:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)ECB政策金利 12月 [ECB限界貸出ファシリティ]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-ECB",
+   "values": [
+    {
+     "forecast": "3.15%",
+     "previous": "2.90%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.5pips"
+  },
+  {
+   "id": "2026-12-17-22:30-9",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)新規失業保険申請件数 11/29 - 12/05 [継続受給者数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IC",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+12.4pips"
+  },
+  {
+   "id": "2026-12-17-22:30-10",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)フィラデルフィア連銀景況指数 12月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-FBOS",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "6.3",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.4pips"
+  },
+  {
+   "id": "2026-12-17-22:30-11",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)新規失業保険申請件数 12/06 - 12/12",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-IC",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": ""
+  },
+  {
+   "id": "2026-12-17-22:30-12",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)住宅着工件数 11月 [住宅着工件数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-HS",
+   "values": [
+    {
+     "forecast": "126.5万件",
+     "previous": "130.9万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2026-12-17-22:30-13",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)住宅着工件数 11月 [住宅着工件数・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-HS",
+   "values": [
+    {
+     "forecast": "-3.7%",
+     "previous": "9.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2026-12-17-22:30-14",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)住宅着工件数 11月 [住宅建築許可件数]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-HS",
+   "values": [
+    {
+     "forecast": "133.0万件",
+     "previous": "129.7万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2026-12-17-22:30-15",
+   "time": "22:30",
+   "at": "2026-12-17T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)住宅着工件数 11月 [住宅建築許可件数・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-HS",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-7.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2026-12-17-24:00-16",
+   "time": "24:00",
+   "at": "2026-12-18T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)中古住宅販売成約指数 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PHSI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-4.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.6pips"
+  },
+  {
+   "id": "2026-12-17-30:45-17",
+   "time": "30:45",
+   "at": "2026-12-18T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "title": "NZ)貿易収支 11月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "NZ-TB",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-27.72億NZドル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.1pips"
+  }
+ ]
+}
