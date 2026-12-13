@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-18",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261218.html",
+ "fetched": "2026-12-13T21:59:55.382Z",
+ "notes": [
+  "週末"
+ ],
+ "events": [
+  {
+   "id": "2026-12-18-06:00-0",
+   "time": "06:00",
+   "at": "2026-12-18T06:00:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)ANZ消費者信頼感指数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "100.2"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-18-06:45-1",
+   "time": "06:45",
+   "at": "2026-12-18T06:45:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)貿易収支",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-27.72億"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.1pips",
+   "mkCode": "NZ-TB"
+  },
+  {
+   "id": "2026-12-18-08:30-2",
+   "time": "08:30",
+   "at": "2026-12-18T08:30:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)全国消費者物価指数",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+2.5%",
+     "previous": "+2.3%"
+    }
+   ],
+   "children": [
+    {
+     "title": "全国消費者物価指数【除生鮮】",
+     "forecast": "+2.6%",
+     "previous": "+2.2%"
+    }
+   ],
+   "links": [],
+   "prevMove": "-3.5pips",
+   "mkCode": "JP-CPI"
+  },
+  {
+   "id": "2026-12-18-09:00-3",
+   "time": "09:00",
+   "at": "2026-12-18T09:00:00+09:00",
+   "country": "NZ",
+   "currency": "NZD",
+   "flag": "ニュージーランド",
+   "title": "NZ)ANZ企業景況感",
+   "rank": "○",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+57.0"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.2pips",
+   "mkCode": "NZ-ANZ"
+  },
+  {
+   "id": "2026-12-18-09:01-4",
+   "time": "09:01",
+   "at": "2026-12-18T09:01:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)GFK消費者信頼感調査",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-21",
+     "previous": "-22"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+6.1pips",
+   "mkCode": "GB-GFK"
+  },
+  {
+   "id": "2026-12-18-09:01-5",
+   "time": "09:01",
+   "at": "2026-12-18T09:01:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": null,
+   "title": "日)BOJ政策金利＆声明発表",
+   "rank": "◎",
+   "emphasis": 0,
+   "kind": "policy",
+   "bg": "orange",
+   "values": [
+    {
+     "forecast": "正午   前後",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat67/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-15:30-6",
+   "time": "15:30",
+   "at": "2026-12-18T15:30:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)植田日銀総裁の記者会見",
+   "rank": "◎",
+   "emphasis": 1,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat70/"
+    }
+   ],
+   "memo": "要人発言"
+  },
+  {
+   "id": "2026-12-18-16:00-7",
+   "time": "16:00",
+   "at": "2026-12-18T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)小売売上高[前月比/前年比]",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-0.2%",
+     "previous": "+0.7%"
+    },
+    {
+     "forecast": "+2.4%",
+     "previous": "+2.3%"
+    }
+   ],
+   "children": [
+    {
+     "title": "小売売上高【除自動車】(前月比)",
+     "forecast": "-0.4%",
+     "previous": "+0.9%",
+     "labels": [
+      "前月比",
+      "前年比"
+     ]
+    },
+    {
+     "title": "小売売上高【除自動車】(前年比)",
+     "forecast": "+2.7%",
+     "previous": "+2.5%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat740/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat474/"
+    }
+   ],
+   "prevMove": "-4.7pips",
+   "mkCode": "GB-RS"
+  },
+  {
+   "id": "2026-12-18-16:00-8",
+   "time": "16:00",
+   "at": "2026-12-18T16:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)GFK消費者信頼感調査",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-29.3",
+     "previous": "-30.2"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.7pips",
+   "mkCode": "DE-GFK"
+  },
+  {
+   "id": "2026-12-18-16:00-9",
+   "time": "16:00",
+   "at": "2026-12-18T16:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "flag": "ドイツ",
+   "title": "独)生産者物価指数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-0.1%",
+     "previous": "+1.4%"
+    },
+    {
+     "forecast": "+8.1%",
+     "previous": "+8.1%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前期比",
+    "前年比"
+   ],
+   "prevMove": "-4.7pips",
+   "mkCode": "DE-PPI"
+  },
+  {
+   "id": "2026-12-18-16:45-10",
+   "time": "16:45",
+   "at": "2026-12-18T16:45:00+09:00",
+   "country": "仏",
+   "currency": "EUR",
+   "flag": "フランス",
+   "title": "仏)生産者物価指数",
+   "rank": "△",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+1.3%"
+    },
+    {
+     "forecast": "-",
+     "previous": "+8.2%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "labels": [
+    "前期比",
+    "前年比"
+   ]
+  },
+  {
+   "id": "2026-12-18-20:00-11",
+   "time": "20:00",
+   "at": "2026-12-18T20:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)CBI企業動向調査",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-13",
+     "previous": "-12"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-18-22:30-12",
+   "time": "22:30",
+   "at": "2026-12-18T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "flag": "カナダ",
+   "title": "加)小売売上高",
+   "rank": "◎",
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-1.5%",
+     "previous": "+0.8%"
+    }
+   ],
+   "children": [
+    {
+     "title": "小売売上高【除自動車】",
+     "forecast": "-1.1%",
+     "previous": "+1.0%"
+    }
+   ],
+   "links": [
+    {
+     "pair": "カナダ円",
+     "url": "https://cadjpy.fxrec.com/cat783/"
+    }
+   ],
+   "prevMove": "-0.3pips",
+   "mkCode": "CA-RS"
+  },
+  {
+   "id": "2026-12-18-22:30-13",
+   "time": "22:30",
+   "at": "2026-12-18T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)第3四半期経常収支",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-3175億",
+     "previous": "-2460億"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat50/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1950/"
+    }
+   ],
+   "prevMove": "+5.5pips",
+   "mkCode": "US-BOP"
+  },
+  {
+   "id": "2026-12-18-24:00-14",
+   "time": "24:00",
+   "at": "2026-12-19T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)景気先行指数",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "±0.0%",
+     "previous": "-0.3%"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat34/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat127/"
+    }
+   ],
+   "prevMove": "+3.6pips",
+   "mkCode": "US-LEI"
+  },
+  {
+   "id": "2026-12-18-24:00-15",
+   "time": "24:00",
+   "at": "2026-12-19T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ミシガン大学消費者信頼感指数【確報値】",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "56.0",
+     "previous": "55.7"
+    }
+   ],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat104/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat105/"
+    }
+   ],
+   "prevMove": "-4.9pips",
+   "mkCode": "US-MSIF"
+  }
+ ],
+ "resultsUpdated": "2026-12-13T21:59:55.384Z"
+}
