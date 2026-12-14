@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261217.html",
- "fetched": "2026-12-13T21:59:55.233Z",
+ "fetched": "2026-12-14T09:48:06.831Z",
  "notes": [
   "-"
  ],
@@ -363,7 +363,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "-",
+     "forecast": "19.4万件",
      "previous": "19.3万件"
     }
    ],
@@ -535,7 +535,7 @@
      "previous": "-4.7%"
     },
     {
-     "forecast": "-",
+     "forecast": "-8.0%",
      "previous": "-17.1%"
     }
    ],
@@ -661,5 +661,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-13T21:59:55.237Z"
+ "resultsUpdated": "2026-12-14T09:48:06.835Z"
 }
