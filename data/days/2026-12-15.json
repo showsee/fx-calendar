@@ -128,7 +128,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-",
+     "forecast": "4.6%",
      "previous": "4.5%"
     }
    ],
@@ -521,5 +521,5 @@
    "mkCode": "NZ-BOP"
   }
  ],
- "resultsUpdated": "2026-12-13T21:59:54.344Z"
+ "resultsUpdated": "2026-12-14T04:38:42.900Z"
 }
