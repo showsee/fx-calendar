@@ -2,7 +2,7 @@
  "date": "2026-12-15",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261215.html",
- "fetched": "2026-12-14T09:48:06.764Z",
+ "fetched": "2026-12-15T02:20:13.452Z",
  "notes": [
   "-"
  ],
@@ -39,7 +39,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "78.2"
+     "previous": "78.2",
+     "actual": "83.5"
     }
    ],
    "children": [],
@@ -62,7 +63,8 @@
    "values": [
     {
      "forecast": "+5.0%",
-     "previous": "+4.8%"
+     "previous": "+4.8%",
+     "actual": "+4.6%"
     }
    ],
    "children": [],
@@ -84,8 +86,9 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+0.7%",
-     "previous": "+0.4%"
+     "forecast": "+0.8%",
+     "previous": "+0.4%",
+     "actual": "+0.5%"
     }
    ],
    "children": [],
@@ -227,7 +230,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "+24.9",
+     "forecast": "+23.0",
      "previous": "+26.5"
     }
    ],
@@ -250,11 +253,11 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-1.0%",
+     "forecast": "-0.1%",
      "previous": "+0.2%"
     },
     {
-     "forecast": "-1.2%",
+     "forecast": "-1.1%",
      "previous": "-1.5%"
     }
    ],
@@ -319,7 +322,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "24.25万件",
+     "forecast": "25.00万件",
      "previous": "24.46万件"
     }
    ],
@@ -365,7 +368,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "-0.2%",
+     "forecast": "-0.1%",
      "previous": "+0.3%"
     },
     {
@@ -385,7 +388,7 @@
     },
     {
      "title": "生産者物価指数【コア】(前年比)",
-     "forecast": "+5.0%",
+     "forecast": "+5.1%",
      "previous": "+5.0%"
     }
    ],
@@ -416,7 +419,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "+9.5",
+     "forecast": "+10.0",
      "previous": "+7.8"
     }
    ],
@@ -521,5 +524,5 @@
    "mkCode": "NZ-BOP"
   }
  ],
- "resultsUpdated": "2026-12-14T09:48:06.767Z"
+ "resultsUpdated": "2026-12-15T02:20:13.461Z"
 }
