@@ -132,14 +132,16 @@
    "values": [
     {
      "forecast": "4.6%",
-     "previous": "4.5%"
+     "previous": "4.5%",
+     "actual": "4.4%"
     }
    ],
    "children": [
     {
      "title": "失業保険申請件数",
      "forecast": "-",
-     "previous": "3.32万件"
+     "previous": "3.32万件",
+     "actual": "1.65万件"
     }
    ],
    "links": [
@@ -199,7 +201,8 @@
    "values": [
     {
      "forecast": "+31.0",
-     "previous": "+35.6"
+     "previous": "+35.6",
+     "actual": "+24.0"
     }
    ],
    "children": [],
@@ -231,7 +234,8 @@
    "values": [
     {
      "forecast": "+23.0",
-     "previous": "+26.5"
+     "previous": "+26.5",
+     "actual": "+21.6"
     }
    ],
    "children": [],
@@ -254,11 +258,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+0.2%"
+     "previous": "+0.2%",
+     "actual": "+0.2%"
     },
     {
      "forecast": "-1.1%",
-     "previous": "-1.5%"
+     "previous": "-1.5%",
+     "actual": "-0.2%"
     }
    ],
    "children": [],
@@ -323,7 +329,8 @@
    "values": [
     {
      "forecast": "25.00万件",
-     "previous": "24.46万件"
+     "previous": "24.46万件",
+     "actual": "25.84万件"
     }
    ],
    "children": [],
@@ -346,7 +353,8 @@
    "values": [
     {
      "forecast": "-1.8%",
-     "previous": "+0.7%"
+     "previous": "+0.7%",
+     "actual": "-0.8%"
     }
    ],
    "children": [],
@@ -369,11 +377,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+0.3%"
+     "previous": "+0.3%",
+     "actual": "-0.1%"
     },
     {
      "forecast": "+5.9%",
-     "previous": "+6.5%"
+     "previous": "+6.5%",
+     "actual": "+5.7%"
     }
    ],
    "children": [
@@ -384,12 +394,14 @@
      "labels": [
       "前月比",
       "前年比"
-     ]
+     ],
+     "actual": "-0.1%"
     },
     {
      "title": "生産者物価指数【コア】(前年比)",
      "forecast": "+5.1%",
-     "previous": "+5.0%"
+     "previous": "+5.0%",
+     "actual": "+4.9%"
     }
    ],
    "links": [
@@ -420,7 +432,8 @@
    "values": [
     {
      "forecast": "+10.0",
-     "previous": "+7.8"
+     "previous": "+7.8",
+     "actual": "15.9"
     }
    ],
    "children": [],
@@ -524,5 +537,5 @@
    "mkCode": "NZ-BOP"
   }
  ],
- "resultsUpdated": "2026-12-15T02:20:13.461Z"
+ "resultsUpdated": "2026-12-15T15:41:25.456Z"
 }
