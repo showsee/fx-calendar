@@ -2,7 +2,7 @@
  "date": "2026-12-16",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261216.html",
- "fetched": "2026-12-16T02:30:00.069Z",
+ "fetched": "2026-12-16T09:40:56.320Z",
  "notes": [
   "-"
  ],
@@ -276,7 +276,8 @@
    "values": [
     {
      "forecast": "48.0",
-     "previous": "47.6"
+     "previous": "47.6",
+     "actual": "48.7"
     }
    ],
    "children": [],
@@ -297,7 +298,8 @@
    "values": [
     {
      "forecast": "48.1",
-     "previous": "47.7"
+     "previous": "47.7",
+     "actual": "45.9"
     }
    ],
    "children": [],
@@ -318,7 +320,8 @@
    "values": [
     {
      "forecast": "54.8",
-     "previous": "55.1"
+     "previous": "55.1",
+     "actual": "52.1"
     }
    ],
    "children": [],
@@ -350,7 +353,8 @@
    "values": [
     {
      "forecast": "54.5",
-     "previous": "55.1"
+     "previous": "55.1",
+     "actual": "52.3"
     }
    ],
    "children": [],
@@ -382,7 +386,8 @@
    "values": [
     {
      "forecast": "52.9",
-     "previous": "53.0"
+     "previous": "53.0",
+     "actual": "52.1"
     }
    ],
    "children": [],
@@ -414,7 +419,8 @@
    "values": [
     {
      "forecast": "51.6",
-     "previous": "51.4"
+     "previous": "51.4",
+     "actual": "50.9"
     }
    ],
    "children": [],
@@ -446,7 +452,8 @@
    "values": [
     {
      "forecast": "52.9",
-     "previous": "53.0"
+     "previous": "53.0",
+     "actual": "51.5"
     }
    ],
    "children": [],
@@ -478,7 +485,8 @@
    "values": [
     {
      "forecast": "53.0",
-     "previous": "53.3"
+     "previous": "53.3",
+     "actual": "50.5"
     }
    ],
    "children": [],
@@ -821,5 +829,5 @@
    "mkCode": "NZ-GDP"
   }
  ],
- "resultsUpdated": "2026-12-16T07:29:40.661Z"
+ "resultsUpdated": "2026-12-16T09:40:56.326Z"
 }
