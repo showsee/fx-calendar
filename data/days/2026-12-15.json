@@ -499,14 +499,16 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+1553億"
+     "previous": "+1553億",
+     "actual": "-137億USD"
     }
    ],
    "children": [
     {
      "title": "対米証券投資【ネットフロー合計】",
      "forecast": "-",
-     "previous": "+2610億"
+     "previous": "+2610億",
+     "actual": "+191億USD"
     }
    ],
    "links": [],
@@ -528,7 +530,8 @@
    "values": [
     {
      "forecast": "-95.00億",
-     "previous": "-16.70億"
+     "previous": "-16.70億",
+     "actual": "-93.34億NZドル"
     }
    ],
    "children": [],
@@ -537,5 +540,5 @@
    "mkCode": "NZ-BOP"
   }
  ],
- "resultsUpdated": "2026-12-15T15:41:25.456Z"
+ "resultsUpdated": "2026-12-16T07:29:40.656Z"
 }

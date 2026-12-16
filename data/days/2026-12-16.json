@@ -124,7 +124,8 @@
    "values": [
     {
      "forecast": "+0.7%",
-     "previous": "-0.5%"
+     "previous": "-0.5%",
+     "actual": "+1.1%"
     }
    ],
    "children": [],
@@ -147,18 +148,21 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+0.5%"
+     "previous": "+0.5%",
+     "actual": "-0.3%"
     },
     {
      "forecast": "+3.7%",
-     "previous": "+3.6%"
+     "previous": "+3.6%",
+     "actual": "+3.6%"
     }
    ],
    "children": [
     {
      "title": "消費者物価指数【コア】[前年比]",
      "forecast": "+2.9%",
-     "previous": "+2.8%"
+     "previous": "+2.8%",
+     "actual": "+2.8%"
     }
    ],
    "links": [
@@ -189,11 +193,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+0.5%"
+     "previous": "+0.5%",
+     "actual": "-0.5%"
     },
     {
      "forecast": "+5.0%",
-     "previous": "+5.1%"
+     "previous": "+5.1%",
+     "actual": "5.0%"
     }
    ],
    "children": [],
@@ -225,18 +231,21 @@
    "values": [
     {
      "forecast": "-0.2%",
-     "previous": "+0.6%"
+     "previous": "+0.6%",
+     "actual": "-0.2%"
     },
     {
      "forecast": "+4.5%",
-     "previous": "+4.2%"
+     "previous": "+4.2%",
+     "actual": "+4.5%"
     }
    ],
    "children": [
     {
      "title": "小売物価指数【コア】[前年比]",
      "forecast": "-",
-     "previous": "+4.1%"
+     "previous": "+4.1%",
+     "actual": "-0.2%"
     }
    ],
    "links": [
@@ -812,5 +821,5 @@
    "mkCode": "NZ-GDP"
   }
  ],
- "resultsUpdated": "2026-12-16T02:30:00.077Z"
+ "resultsUpdated": "2026-12-16T07:29:40.661Z"
 }
