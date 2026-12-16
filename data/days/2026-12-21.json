@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-21",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-21-10:00-0",
+   "time": "10:00",
+   "at": "2026-12-21T10:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)中国最優遇貸出金利（ローンプライムレート） 12月 [中国最優遇貸出金利（ローンプライムレート　1年）]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-PBOC",
+   "values": [
+    {
+     "forecast": "3.00%",
+     "previous": "3.00%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-7.6pips"
+  },
+  {
+   "id": "2026-12-21-10:00-1",
+   "time": "10:00",
+   "at": "2026-12-21T10:00:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)中国最優遇貸出金利（ローンプライムレート） 12月 [中国最優遇貸出金利（ローンプライムレート　5年）]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-PBOC",
+   "values": [
+    {
+     "forecast": "3.50%",
+     "previous": "3.50%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-7.6pips"
+  }
+ ]
+}

@@ -518,7 +518,8 @@
    "values": [
     {
      "forecast": "-96億",
-     "previous": "-103億"
+     "previous": "-103億",
+     "actual": "-183億ユーロ"
     }
    ],
    "children": [],
@@ -541,7 +542,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-0.8%"
+     "previous": "-0.8%",
+     "actual": "-0.9%"
     }
    ],
    "children": [],
@@ -564,14 +566,16 @@
    "values": [
     {
      "forecast": "±0.0%",
-     "previous": "+0.2%"
+     "previous": "+0.2%",
+     "actual": "0.0%"
     }
    ],
    "children": [
     {
      "title": "小売売上高【除自動車】",
      "forecast": "-0.1%",
-     "previous": "+0.6%"
+     "previous": "+0.6%",
+     "actual": "0.0%"
     }
    ],
    "links": [
@@ -619,7 +623,8 @@
    "values": [
     {
      "forecast": "+0.1%",
-     "previous": "-0.4%"
+     "previous": "-0.4%",
+     "actual": "-0.1%"
     }
    ],
    "children": [],
@@ -651,7 +656,8 @@
    "values": [
     {
      "forecast": "76.8%",
-     "previous": "76.4%   (76.8%)"
+     "previous": "76.4%   (76.8%)",
+     "actual": "76.7%"
     }
    ],
    "children": [],
@@ -672,7 +678,8 @@
    "values": [
     {
      "forecast": "54.0",
-     "previous": "53.8"
+     "previous": "53.8",
+     "actual": "52.2"
     }
    ],
    "children": [],
@@ -704,7 +711,8 @@
    "values": [
     {
      "forecast": "54.5",
-     "previous": "53.8"
+     "previous": "53.8",
+     "actual": "51.7"
     }
    ],
    "children": [],
@@ -725,7 +733,8 @@
    "values": [
     {
      "forecast": "+0.7%",
-     "previous": "+0.5%"
+     "previous": "+0.5%",
+     "actual": "0.7%"
     }
    ],
    "children": [],
@@ -757,7 +766,8 @@
    "values": [
     {
      "forecast": "25",
-     "previous": "25"
+     "previous": "25",
+     "actual": "24"
     }
    ],
    "children": [],
@@ -780,7 +790,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+2361"
+     "previous": "+2361",
+     "actual": "-207.4万バレル"
     }
    ],
    "children": [],
@@ -829,5 +840,5 @@
    "mkCode": "NZ-GDP"
   }
  ],
- "resultsUpdated": "2026-12-16T09:40:56.326Z"
+ "resultsUpdated": "2026-12-16T18:15:16.291Z"
 }
