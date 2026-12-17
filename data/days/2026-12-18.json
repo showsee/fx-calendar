@@ -43,7 +43,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-27.72億"
+     "previous": "-27.72億",
+     "actual": "-13.41億NZD"
     }
    ],
    "children": [],
@@ -460,5 +461,5 @@
    "mkCode": "US-MSIF"
   }
  ],
- "resultsUpdated": "2026-12-17T13:34:04.088Z"
+ "resultsUpdated": "2026-12-17T21:58:43.588Z"
 }

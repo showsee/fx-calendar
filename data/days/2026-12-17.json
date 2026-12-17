@@ -674,7 +674,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-27.72億"
+     "previous": "-27.72億",
+     "actual": "-13.41億NZD"
     }
    ],
    "children": [],
@@ -683,5 +684,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-17T18:01:51.978Z"
+ "resultsUpdated": "2026-12-17T21:58:43.586Z"
 }
