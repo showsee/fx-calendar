@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261217.html",
- "fetched": "2026-12-16T17:26:58.384Z",
+ "fetched": "2026-12-17T02:00:10.485Z",
  "notes": [
   "-"
  ],
@@ -55,14 +55,16 @@
    "values": [
     {
      "forecast": "4.9%",
-     "previous": "4.9%"
+     "previous": "4.9%",
+     "actual": "4.8%"
     }
    ],
    "children": [
     {
      "title": "新規雇用者数",
-     "forecast": "+2.50万人",
-     "previous": "-4.35万人"
+     "forecast": "+2.00万人",
+     "previous": "-4.35万人",
+     "actual": "1.79万人"
     }
    ],
    "links": [
@@ -124,7 +126,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "90.7",
+     "forecast": "90.8",
      "previous": "90.6"
     }
    ],
@@ -365,7 +367,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "19.4万件",
+     "forecast": "19.5万件",
      "previous": "19.3万件"
     }
    ],
@@ -397,14 +399,14 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "125.5万件",
+     "forecast": "125.0万件",
      "previous": "130.9万件"
     }
    ],
    "children": [
     {
      "title": "建設許可件数",
-     "forecast": "132.0万件",
+     "forecast": "131.0万件",
      "previous": "129.5万件"
     }
    ],
@@ -533,11 +535,11 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "+0.5%",
+     "forecast": "-0.1%",
      "previous": "-4.7%"
     },
     {
-     "forecast": "-8.0%",
+     "forecast": "-16.3%",
      "previous": "-17.1%"
     }
    ],
@@ -594,7 +596,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "+15",
+     "forecast": "+14",
      "previous": "+18"
     }
    ],
@@ -663,5 +665,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-17T00:11:32.492Z"
+ "resultsUpdated": "2026-12-17T02:00:10.494Z"
 }
