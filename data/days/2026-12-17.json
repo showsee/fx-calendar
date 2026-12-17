@@ -127,19 +127,22 @@
    "values": [
     {
      "forecast": "90.8",
-     "previous": "90.6"
+     "previous": "90.6",
+     "actual": "90.7"
     }
    ],
    "children": [
     {
      "title": "IFO現況指数",
      "forecast": "89.4",
-     "previous": "89.4"
+     "previous": "89.4",
+     "actual": "89.9"
     },
     {
      "title": "IFO景気期待指数",
      "forecast": "92.0",
-     "previous": "91.9"
+     "previous": "91.9",
+     "actual": "91.5"
     }
    ],
    "links": [
@@ -170,18 +173,21 @@
    "values": [
     {
      "forecast": "-0.6%",
-     "previous": "-0.6%"
+     "previous": "-0.6%",
+     "actual": "-0.6%"
     },
     {
      "forecast": "+3.7%",
-     "previous": "+3.7%"
+     "previous": "+3.7%",
+     "actual": "+3.7%"
     }
    ],
    "children": [
     {
      "title": "消費者物価指数【改定値】【コア】",
      "forecast": "+2.4%",
-     "previous": "+2.4%"
+     "previous": "+2.4%",
+     "actual": "-0.6%"
     }
    ],
    "links": [],
@@ -207,7 +213,8 @@
    "values": [
     {
      "forecast": "25bp   利上げ   4.25%",
-     "previous": "25bp  利上げ  4.00%"
+     "previous": "25bp  利上げ  4.00%",
+     "actual": "4.00%"
     }
    ],
    "children": [],
@@ -665,5 +672,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-17T02:00:10.494Z"
+ "resultsUpdated": "2026-12-17T12:33:10.223Z"
 }
