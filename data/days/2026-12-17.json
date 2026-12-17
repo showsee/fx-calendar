@@ -22,11 +22,13 @@
    "values": [
     {
      "forecast": "+0.5%",
-     "previous": "+0.2%"
+     "previous": "+0.2%",
+     "actual": "+0.3%"
     },
     {
      "forecast": "+2.1%",
-     "previous": "+2.6%"
+     "previous": "+2.6%",
+     "actual": "+1.7%"
     }
    ],
    "children": [],
@@ -661,5 +663,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-16T17:26:58.390Z"
+ "resultsUpdated": "2026-12-17T00:11:32.492Z"
 }
