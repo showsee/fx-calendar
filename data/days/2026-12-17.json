@@ -354,7 +354,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+194.6億"
+     "previous": "+194.6億",
+     "actual": "288億カナダドル"
     }
    ],
    "children": [],
@@ -418,7 +419,8 @@
     {
      "title": "建設許可件数",
      "forecast": "131.0万件",
-     "previous": "129.5万件"
+     "previous": "129.5万件",
+     "actual": "119.1万件"
     }
    ],
    "links": [
@@ -483,7 +485,7 @@
     {
      "forecast": "-0.4%",
      "previous": "+1.1%",
-     "actual": "0.8%"
+     "actual": "+0.8%"
     },
     {
      "forecast": "+8.6%",
@@ -550,11 +552,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "-4.7%"
+     "previous": "-4.7%",
+     "actual": "-0.6%"
     },
     {
      "forecast": "-16.3%",
-     "previous": "-17.1%"
+     "previous": "-17.1%",
+     "actual": "-16.4%"
     }
    ],
    "children": [],
@@ -679,5 +683,5 @@
    "mkCode": "NZ-TB"
   }
  ],
- "resultsUpdated": "2026-12-17T13:34:04.068Z"
+ "resultsUpdated": "2026-12-17T18:01:51.978Z"
 }

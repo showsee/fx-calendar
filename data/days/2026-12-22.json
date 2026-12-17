@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-22",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-22-16:00-0",
+   "time": "16:00",
+   "at": "2026-12-22T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)実質ＧＤＰ（確報値） 第3四半期 [前期比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-GDPF",
+   "values": [
+    {
+     "forecast": "0.7%",
+     "previous": "0.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+7.0pips"
+  },
+  {
+   "id": "2026-12-22-16:00-1",
+   "time": "16:00",
+   "at": "2026-12-22T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)実質ＧＤＰ（確報値） 第3四半期 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-GDPF",
+   "values": [
+    {
+     "forecast": "1.9%",
+     "previous": "1.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+7.0pips"
+  },
+  {
+   "id": "2026-12-22-16:00-2",
+   "time": "16:00",
+   "at": "2026-12-22T16:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "title": "英)経常収支 第3四半期",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "GB-BOP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-199億ポンド",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+7.0pips"
+  },
+  {
+   "id": "2026-12-22-24:00-3",
+   "time": "24:00",
+   "at": "2026-12-23T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)コンファレンスボード消費者信頼感指数 12月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-CCCI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "103.3",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+9.9pips"
+  },
+  {
+   "id": "2026-12-22-24:00-4",
+   "time": "24:00",
+   "at": "2026-12-23T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)リッチモンド連銀製造業指数 12月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-RMI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "3",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+9.9pips"
+  }
+ ]
+}
