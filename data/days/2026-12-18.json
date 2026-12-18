@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261218.html",
- "fetched": "2026-12-18T01:08:36.586Z",
+ "fetched": "2026-12-18T13:06:32.363Z",
  "notes": [
   "週末"
  ],
@@ -194,11 +194,13 @@
    "values": [
     {
      "forecast": "-0.3%",
-     "previous": "+0.7%"
+     "previous": "+0.7%",
+     "actual": "+0.3%"
     },
     {
      "forecast": "+2.4%",
-     "previous": "+2.3%"
+     "previous": "+2.3%",
+     "actual": "+2.7%"
     }
    ],
    "children": [
@@ -209,12 +211,14 @@
      "labels": [
       "前月比",
       "前年比"
-     ]
+     ],
+     "actual": "+0.1%"
     },
     {
      "title": "小売売上高【除自動車】(前年比)",
      "forecast": "+2.6%",
-     "previous": "+2.5%"
+     "previous": "+2.5%",
+     "actual": "+2.9%"
     }
    ],
    "links": [
@@ -245,7 +249,8 @@
    "values": [
     {
      "forecast": "-29.8",
-     "previous": "-30.2"
+     "previous": "-30.2",
+     "actual": "-31.2"
     }
    ],
    "children": [],
@@ -268,11 +273,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "+1.4%"
+     "previous": "+1.4%",
+     "actual": "0.4%"
     },
     {
      "forecast": "+8.1%",
-     "previous": "+8.1%"
+     "previous": "+8.1%",
+     "actual": "8.5%"
     }
    ],
    "children": [],
@@ -482,5 +489,5 @@
    "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-18T01:08:36.590Z"
+ "resultsUpdated": "2026-12-18T13:06:32.367Z"
 }
