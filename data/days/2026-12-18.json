@@ -2,7 +2,7 @@
  "date": "2026-12-18",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261218.html",
- "fetched": "2026-12-17T13:34:04.085Z",
+ "fetched": "2026-12-18T01:08:36.586Z",
  "notes": [
   "週末"
  ],
@@ -67,14 +67,16 @@
    "values": [
     {
      "forecast": "+2.5%",
-     "previous": "+2.3%"
+     "previous": "+2.3%",
+     "actual": "+2.5%"
     }
    ],
    "children": [
     {
      "title": "全国消費者物価指数【除生鮮】",
      "forecast": "+2.6%",
-     "previous": "+2.2%"
+     "previous": "+2.2%",
+     "actual": "+2.6%"
     }
    ],
    "links": [],
@@ -96,7 +98,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "+57.0"
+     "previous": "+57.0",
+     "actual": "+54.3"
     }
    ],
    "children": [],
@@ -119,7 +122,8 @@
    "values": [
     {
      "forecast": "-21",
-     "previous": "-22"
+     "previous": "-22",
+     "actual": "-22"
     }
    ],
    "children": [],
@@ -189,7 +193,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-0.2%",
+     "forecast": "-0.3%",
      "previous": "+0.7%"
     },
     {
@@ -200,7 +204,7 @@
    "children": [
     {
      "title": "小売売上高【除自動車】(前月比)",
-     "forecast": "-0.4%",
+     "forecast": "-0.5%",
      "previous": "+0.9%",
      "labels": [
       "前月比",
@@ -209,7 +213,7 @@
     },
     {
      "title": "小売売上高【除自動車】(前年比)",
-     "forecast": "+2.7%",
+     "forecast": "+2.6%",
      "previous": "+2.5%"
     }
    ],
@@ -240,7 +244,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-29.3",
+     "forecast": "-29.8",
      "previous": "-30.2"
     }
    ],
@@ -378,7 +382,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "-3175億",
+     "forecast": "-3350億",
      "previous": "-2460億"
     }
    ],
@@ -410,7 +414,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "±0.0%",
+     "forecast": "-0.1%",
      "previous": "-0.3%"
     }
    ],
@@ -442,7 +446,7 @@
    "bg": "pink",
    "values": [
     {
-     "forecast": "56.0",
+     "forecast": "55.8",
      "previous": "55.7"
     }
    ],
@@ -459,7 +463,24 @@
    ],
    "prevMove": "-4.9pips",
    "mkCode": "US-MSIF"
+  },
+  {
+   "id": "2026-12-18-25:00-16",
+   "time": "25:00",
+   "at": "2026-12-19T01:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ボウマンFRB副議長の発言(投票権あり)",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "speech",
+   "bg": "yellow",
+   "values": [],
+   "children": [],
+   "links": [],
+   "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-17T21:58:43.588Z"
+ "resultsUpdated": "2026-12-18T01:08:36.590Z"
 }
