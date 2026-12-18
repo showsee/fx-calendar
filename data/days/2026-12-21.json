@@ -50,6 +50,29 @@
    "children": [],
    "links": [],
    "prevMove": "-7.6pips"
+  },
+  {
+   "id": "2026-12-21-18:30-2",
+   "time": "18:30",
+   "at": "2026-12-21T18:30:00+09:00",
+   "country": "南ア",
+   "currency": "ZAR",
+   "title": "南ア)SACCI景況感指数 11月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "ZA-SAPMI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-6.6pips"
   }
  ]
 }
