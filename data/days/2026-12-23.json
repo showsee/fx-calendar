@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-23",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-23-22:30-0",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "加",
+   "currency": "CAD",
+   "title": "加)実質GDP 10月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CA-GDP",
+   "values": [
+    {
+     "forecast": "0.2%",
+     "previous": "-0.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.6pips"
+  },
+  {
+   "id": "2026-12-23-22:30-1",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)個人所得・支出 11月 [個人所得・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PE",
+   "values": [
+    {
+     "forecast": "0.3%",
+     "previous": "0.7%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-2",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)個人所得・支出 11月 [個人支出・前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PE",
+   "values": [
+    {
+     "forecast": "0.3%",
+     "previous": "0.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-3",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PCE価格指数 11月 [PCE価格指数・前年比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PCE",
+   "values": [
+    {
+     "forecast": "3.7%",
+     "previous": "3.8%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-4",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PCE価格指数 11月 [コアPCE価格指数・前年比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PCE",
+   "values": [
+    {
+     "forecast": "3.3%",
+     "previous": "3.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-5",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)耐久財受注（速報値） 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-DGOP",
+   "values": [
+    {
+     "forecast": "-0.5%",
+     "previous": "0.2%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-6",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)耐久財受注（速報値） 11月 [輸送除くコア・前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-DGOP",
+   "values": [
+    {
+     "forecast": "0.4%",
+     "previous": "0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.3pips"
+  },
+  {
+   "id": "2026-12-23-22:30-7",
+   "time": "22:30",
+   "at": "2026-12-23T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)実質ＧＤＰ（確報値） 第3四半期 [実質GDP・前期比年率]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-GDPT",
+   "values": [
+    {
+     "forecast": "4.3%",
+     "previous": "4.3%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-10.1pips"
+  },
+  {
+   "id": "2026-12-23-24:00-8",
+   "time": "24:00",
+   "at": "2026-12-24T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)新築住宅販売件数 11月 [新築住宅販売件数]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-NHS",
+   "values": [
+    {
+     "forecast": "65.5万件",
+     "previous": "70.1万件",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-11.4pips"
+  },
+  {
+   "id": "2026-12-23-24:30-9",
+   "time": "24:30",
+   "at": "2026-12-24T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/12 - 12/18 [原油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-207.4万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.0pips"
+  },
+  {
+   "id": "2026-12-23-24:30-10",
+   "time": "24:30",
+   "at": "2026-12-24T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/12 - 12/18 [ガソリン在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "310.9万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.0pips"
+  },
+  {
+   "id": "2026-12-23-24:30-11",
+   "time": "24:30",
+   "at": "2026-12-24T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/12 - 12/18 [留出油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "63.7万バレル",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.0pips"
+  }
+ ]
+}

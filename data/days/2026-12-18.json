@@ -356,14 +356,16 @@
    "values": [
     {
      "forecast": "-1.5%",
-     "previous": "+0.8%"
+     "previous": "+0.8%",
+     "actual": "-1.0%"
     }
    ],
    "children": [
     {
      "title": "小売売上高【除自動車】",
      "forecast": "-1.1%",
-     "previous": "+1.0%"
+     "previous": "+1.0%",
+     "actual": "-0.4%"
     }
    ],
    "links": [
@@ -390,7 +392,8 @@
    "values": [
     {
      "forecast": "-3350億",
-     "previous": "-2460億"
+     "previous": "-2460億",
+     "actual": "-3614億USD"
     }
    ],
    "children": [],
@@ -422,7 +425,8 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "-0.3%"
+     "previous": "-0.3%",
+     "actual": "-0.5%"
     }
    ],
    "children": [],
@@ -454,7 +458,8 @@
    "values": [
     {
      "forecast": "55.8",
-     "previous": "55.7"
+     "previous": "55.7",
+     "actual": "56.4"
     }
    ],
    "children": [],
@@ -489,5 +494,5 @@
    "memo": "要人発言"
   }
  ],
- "resultsUpdated": "2026-12-18T13:06:32.367Z"
+ "resultsUpdated": "2026-12-18T18:15:28.410Z"
 }
