@@ -88,7 +88,7 @@
    "mkCode": "US-CCCI",
    "values": [
     {
-     "forecast": "",
+     "forecast": "101.5",
      "previous": "103.3",
      "actual": ""
     }
@@ -111,7 +111,7 @@
    "mkCode": "US-RMI",
    "values": [
     {
-     "forecast": "",
+     "forecast": "5",
      "previous": "3",
      "actual": ""
     }
