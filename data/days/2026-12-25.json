@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-25",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-25-08:30-0",
+   "time": "08:30",
+   "at": "2026-12-25T08:30:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)雇用統計 11月 [完全失業率]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-UER",
+   "values": [
+    {
+     "forecast": "2.4%",
+     "previous": "2.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.6pips"
+  }
+ ]
+}
