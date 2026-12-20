@@ -1,78 +1,103 @@
 {
  "date": "2026-12-21",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261221.html",
+ "fetched": "2026-12-20T12:42:20.268Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "週明け"
  ],
  "events": [
   {
-   "id": "2026-12-21-10:00-0",
-   "time": "10:00",
-   "at": "2026-12-21T10:00:00+09:00",
-   "country": "中",
-   "currency": "CNY",
-   "title": "中)中国最優遇貸出金利（ローンプライムレート） 12月 [中国最優遇貸出金利（ローンプライムレート　1年）]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-21-09:30-0",
+   "time": "09:30",
+   "at": "2026-12-21T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)民間部門信用",
+   "rank": "△",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-PBOC",
+   "bg": null,
    "values": [
     {
-     "forecast": "3.00%",
-     "previous": "3.00%",
-     "actual": ""
+     "forecast": "+0.4%",
+     "previous": "+0.4%"
+    },
+    {
+     "forecast": "-",
+     "previous": "+8.1%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-7.6pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ]
   },
   {
-   "id": "2026-12-21-10:00-1",
-   "time": "10:00",
-   "at": "2026-12-21T10:00:00+09:00",
-   "country": "中",
-   "currency": "CNY",
-   "title": "中)中国最優遇貸出金利（ローンプライムレート） 12月 [中国最優遇貸出金利（ローンプライムレート　5年）]",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-21-20:00-1",
+   "time": "20:00",
+   "at": "2026-12-21T20:00:00+09:00",
+   "country": "英",
+   "currency": "GBP",
+   "flag": "英国",
+   "title": "英)CBI流通取引調査",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-PBOC",
+   "bg": null,
    "values": [
     {
-     "forecast": "3.50%",
-     "previous": "3.50%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "+9"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "-7.6pips"
+   "links": []
   },
   {
-   "id": "2026-12-21-18:30-2",
-   "time": "18:30",
-   "at": "2026-12-21T18:30:00+09:00",
-   "country": "南ア",
-   "currency": "ZAR",
-   "title": "南ア)SACCI景況感指数 11月",
-   "rank": null,
-   "mkImportance": 3,
+   "id": "2026-12-21-22:30-2",
+   "time": "22:30",
+   "at": "2026-12-21T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)シカゴ連銀全米活動指数",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "ZA-SAPMI",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "",
-     "previous": "",
-     "actual": ""
+     "forecast": "±0.00",
+     "previous": "-0.06"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "-6.6pips"
+   "links": []
+  },
+  {
+   "id": "2026-12-21-22:30-3",
+   "time": "22:30",
+   "at": "2026-12-21T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": []
   }
  ]
 }

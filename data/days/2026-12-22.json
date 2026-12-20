@@ -1,32 +1,37 @@
 {
  "date": "2026-12-22",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261222.html",
+ "fetched": "2026-12-20T12:42:20.287Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "-"
  ],
  "events": [
   {
-   "id": "2026-12-22-16:00-0",
-   "time": "16:00",
-   "at": "2026-12-22T16:00:00+09:00",
-   "country": "英",
-   "currency": "GBP",
-   "title": "英)実質ＧＤＰ（確報値） 第3四半期 [前期比]",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-GDPF",
+   "id": "2026-12-22-09:30-0",
+   "time": "09:30",
+   "at": "2026-12-22T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "flag": "オーストラリア",
+   "title": "豪)RBA議事録公表(12月7日・8日開催分)",
+   "rank": "◎",
+   "emphasis": 1,
+   "kind": "policy",
+   "bg": "orange",
    "values": [
     {
-     "forecast": "0.7%",
-     "previous": "0.7%",
-     "actual": ""
+     "forecast": "-",
+     "previous": "-"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+7.0pips"
+   "links": [
+    {
+     "pair": "豪ドル円",
+     "url": "https://audjpy.fxrec.com/rba_2/"
+    }
+   ]
   },
   {
    "id": "2026-12-22-16:00-1",
@@ -34,22 +39,39 @@
    "at": "2026-12-22T16:00:00+09:00",
    "country": "英",
    "currency": "GBP",
-   "title": "英)実質ＧＤＰ（確報値） 第3四半期 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "英国",
+   "title": "英)第3四半期GDP【改定値】",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-GDPF",
+   "bg": null,
    "values": [
     {
-     "forecast": "1.9%",
-     "previous": "1.9%",
-     "actual": ""
+     "forecast": "+0.7%",
+     "previous": "+0.7%"
+    },
+    {
+     "forecast": "+1.9%",
+     "previous": "+1.9%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+7.0pips"
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/gdp_1/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/gdp_1/"
+    }
+   ],
+   "labels": [
+    "前期比",
+    "前年比"
+   ],
+   "prevMove": "+7.0pips",
+   "mkCode": "GB-GDPF"
   },
   {
    "id": "2026-12-22-16:00-2",
@@ -57,22 +79,31 @@
    "at": "2026-12-22T16:00:00+09:00",
    "country": "英",
    "currency": "GBP",
-   "title": "英)経常収支 第3四半期",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "英国",
+   "title": "英)第3四半期経常収支",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "GB-BOP",
+   "bg": null,
    "values": [
     {
-     "forecast": "",
-     "previous": "-199億ポンド",
-     "actual": ""
+     "forecast": "-",
+     "previous": "-199億"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+7.0pips"
+   "links": [
+    {
+     "pair": "ポンドドル",
+     "url": "https://gbpusd.fxrec.com/cat739/"
+    },
+    {
+     "pair": "ポンド円",
+     "url": "https://gbpjpy.fxrec.com/cat607/"
+    }
+   ],
+   "prevMove": "+7.0pips",
+   "mkCode": "GB-BOP"
   },
   {
    "id": "2026-12-22-24:00-3",
@@ -80,22 +111,31 @@
    "at": "2026-12-23T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)コンファレンスボード消費者信頼感指数 12月",
-   "rank": null,
-   "mkImportance": 4,
+   "flag": "米国",
+   "title": "米)消費者信頼感指数",
+   "rank": "AA",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-CCCI",
+   "bg": "pink",
    "values": [
     {
      "forecast": "101.5",
-     "previous": "103.3",
-     "actual": ""
+     "previous": "103.3"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+9.9pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat29/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat94/"
+    }
+   ],
+   "prevMove": "+9.9pips",
+   "mkCode": "US-CCCI"
   },
   {
    "id": "2026-12-22-24:00-4",
@@ -103,22 +143,49 @@
    "at": "2026-12-23T00:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)リッチモンド連銀製造業指数 12月",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)リッチモンド連銀製造業指数",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-RMI",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "5",
-     "previous": "3",
-     "actual": ""
+     "forecast": "+4",
+     "previous": "+3"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+9.9pips"
+   "prevMove": "+9.9pips",
+   "mkCode": "US-RMI"
+  },
+  {
+   "id": "2026-12-22-27:00-5",
+   "time": "27:00",
+   "at": "2026-12-23T03:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)20年債入札",
+   "rank": "AA",
+   "emphasis": 2,
+   "kind": "auction",
+   "bg": "pink",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat232/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat231/"
+    }
+   ],
+   "memo": "130億ドル"
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-20T12:42:20.288Z"
 }
