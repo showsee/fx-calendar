@@ -47,7 +47,7 @@
    "bg": null,
    "values": [
     {
-     "forecast": "-",
+     "forecast": "117.3",
      "previous": "117.3"
     }
    ],
@@ -116,5 +116,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-21T00:52:13.569Z"
+ "resultsUpdated": "2026-12-21T14:43:44.573Z"
 }
