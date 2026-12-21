@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261221.html",
- "fetched": "2026-12-20T12:42:20.268Z",
+ "fetched": "2026-12-21T00:52:11.538Z",
  "notes": [
   "週明け"
  ],
@@ -22,7 +22,8 @@
    "values": [
     {
      "forecast": "+0.4%",
-     "previous": "+0.4%"
+     "previous": "+0.4%",
+     "actual": "+0.6%"
     },
     {
      "forecast": "-",
@@ -99,5 +100,6 @@
    "children": [],
    "links": []
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-21T00:52:11.540Z"
 }

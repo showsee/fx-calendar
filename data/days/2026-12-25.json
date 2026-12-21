@@ -1,8 +1,10 @@
 {
  "date": "2026-12-25",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261225.html",
+ "fetched": "2026-12-21T00:52:14.223Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "クリスマスで多くの国が休場(日本以外のほとんどの国が休場)"
  ],
  "events": [
   {
@@ -11,22 +13,121 @@
    "at": "2026-12-25T08:30:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)雇用統計 11月 [完全失業率]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)東京都区部消費者物価指数",
+   "rank": "◎",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-UER",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+3.2%",
+     "previous": "+2.8%"
+    }
+   ],
+   "children": [
+    {
+     "title": "東京都区部消費者物価指数【除生鮮】",
+     "forecast": "+3.2%",
+     "previous": "+2.9%"
+    }
+   ],
+   "links": [],
+   "prevMove": "+0.6pips",
+   "mkCode": "JP-TCPI"
+  },
+  {
+   "id": "2026-12-25-08:30-1",
+   "time": "08:30",
+   "at": "2026-12-25T08:30:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)失業率",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
    "values": [
     {
      "forecast": "2.4%",
-     "previous": "2.4%",
-     "actual": ""
+     "previous": "2.4%"
+    }
+   ],
+   "children": [
+    {
+     "title": "有効求人倍率",
+     "forecast": "1.19",
+     "previous": "1.19"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "2026-12-25-14:00-2",
+   "time": "14:00",
+   "at": "2026-12-25T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)住宅着工戸数",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+0.4%",
+     "previous": "-10.0%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+0.6pips"
+   "prevMove": "+3.5pips",
+   "mkCode": "JP-HS"
+  },
+  {
+   "id": "2026-12-25-14:00-3",
+   "time": "14:00",
+   "at": "2026-12-25T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)建設工事受注",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "+39.9%"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-25-14:00-4",
+   "time": "14:00",
+   "at": "2026-12-25T14:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": []
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-21T00:52:14.223Z"
 }
