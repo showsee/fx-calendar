@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-28-08:50-0",
+   "time": "08:50",
+   "at": "2026-12-28T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)鉱工業生産（速報値） 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-IPP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "-0.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+2.7pips"
+  },
+  {
+   "id": "2026-12-28-22:30-1",
+   "time": "22:30",
+   "at": "2026-12-28T22:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)卸売在庫（速報値） 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-WSIP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "1.0%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+1.0pips"
+  }
+ ]
+}

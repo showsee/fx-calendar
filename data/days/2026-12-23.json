@@ -347,7 +347,8 @@
    "values": [
     {
      "forecast": "65.0万件",
-     "previous": "70.1万件"
+     "previous": "70.1万件",
+     "actual": "56.2万件"
     }
    ],
    "children": [],
@@ -379,7 +380,8 @@
    "values": [
     {
      "forecast": "-",
-     "previous": "-207.4万"
+     "previous": "-207.4万",
+     "actual": "82.8万バレル"
     }
    ],
    "children": [],
@@ -418,5 +420,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-23T14:07:41.419Z"
+ "resultsUpdated": "2026-12-23T16:40:57.989Z"
 }
