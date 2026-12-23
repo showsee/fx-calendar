@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261224.html",
- "fetched": "2026-12-22T14:26:22.370Z",
+ "fetched": "2026-12-23T01:55:53.347Z",
  "notes": [
   "クリスマス前日で複数の国の金融市場が休場や短縮取引(米国の株式市場は日本時間27時まで)"
  ],
@@ -63,58 +63,26 @@
    "mkCode": "JP-LIF"
   },
   {
-   "id": "2026-12-24-22:30-2",
-   "time": "22:30",
-   "at": "2026-12-24T22:30:00+09:00",
+   "id": "2026-12-24-14:00-2",
+   "time": "14:00",
+   "at": "2026-12-24T14:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "flag": "米国",
-   "title": "米)新規失業保険申請件数",
-   "rank": "AA",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
    "emphasis": 2,
    "kind": "indicator",
    "bg": "pink",
    "values": [
     {
-     "forecast": "19.0万件",
-     "previous": "18.1万件"
-    }
-   ],
-   "children": [],
-   "links": [
-    {
-     "pair": "ユーロドル",
-     "url": "https://fxrec.com/cat42/"
-    },
-    {
-     "pair": "ドル円",
-     "url": "https://usdjpy.fxrec.com/cat135/"
-    }
-   ],
-   "prevMove": "-0.6pips",
-   "mkCode": "US-IC"
-  },
-  {
-   "id": "2026-12-24-24:30-3",
-   "time": "24:30",
-   "at": "2026-12-25T00:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "flag": "米国",
-   "title": "米)週間天然ガス貯蔵量",
-   "rank": "B",
-   "emphasis": 0,
-   "kind": "indicator",
-   "bg": "pink",
-   "values": [
-    {
      "forecast": "-",
-     "previous": "-55"
+     "previous": ""
     }
    ],
    "children": [],
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-22T14:26:22.370Z"
+ "resultsUpdated": "2026-12-23T01:55:53.348Z"
 }
