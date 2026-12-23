@@ -69,11 +69,13 @@
    "values": [
     {
      "forecast": "-0.2%",
-     "previous": "+1.8%"
+     "previous": "+1.8%",
+     "actual": "-0.3%"
     },
     {
      "forecast": "+11.5%",
-     "previous": "+12.2%"
+     "previous": "+12.2%",
+     "actual": "11.3%"
     }
    ],
    "children": [],
@@ -401,5 +403,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-23T01:55:53.337Z"
+ "resultsUpdated": "2026-12-23T09:10:37.530Z"
 }
