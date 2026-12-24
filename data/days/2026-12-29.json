@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-29",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2026-12-29-23:00-0",
+   "time": "23:00",
+   "at": "2026-12-29T23:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)S&Pケースシラー住宅価格（20都市） 10月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-CSHP",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "2.56%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.7pips"
+  }
+ ]
+}
