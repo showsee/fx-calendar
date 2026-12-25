@@ -22,14 +22,16 @@
    "values": [
     {
      "forecast": "+3.2%",
-     "previous": "+2.8%"
+     "previous": "+2.8%",
+     "actual": "+3.1%"
     }
    ],
    "children": [
     {
      "title": "東京都区部消費者物価指数【除生鮮】",
      "forecast": "+3.2%",
-     "previous": "+2.9%"
+     "previous": "+2.9%",
+     "actual": "+3.1%"
     }
    ],
    "links": [],
@@ -51,14 +53,16 @@
    "values": [
     {
      "forecast": "2.4%",
-     "previous": "2.4%"
+     "previous": "2.4%",
+     "actual": "2.5%"
     }
    ],
    "children": [
     {
      "title": "有効求人倍率",
      "forecast": "1.19",
-     "previous": "1.19"
+     "previous": "1.19",
+     "actual": "1.20"
     }
    ],
    "links": []
@@ -129,5 +133,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-24T14:10:22.676Z"
+ "resultsUpdated": "2026-12-25T01:00:20.344Z"
 }
