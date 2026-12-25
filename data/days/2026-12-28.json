@@ -19,7 +19,7 @@
    "mkCode": "JP-IPP",
    "values": [
     {
-     "forecast": "",
+     "forecast": "5.1%",
      "previous": "-0.9%",
      "actual": ""
     }
@@ -42,7 +42,7 @@
    "mkCode": "US-WSIP",
    "values": [
     {
-     "forecast": "",
+     "forecast": "0.7%",
      "previous": "1.0%",
      "actual": ""
     }
