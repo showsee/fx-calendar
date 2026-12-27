@@ -1,8 +1,11 @@
 {
  "date": "2026-12-28",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261228.html",
+ "fetched": "2026-12-27T13:44:05.540Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "クリスマス翌日の振替で複数の国が休場(日本と米国は通常通り)",
+  "週明け"
  ],
  "events": [
   {
@@ -11,45 +14,207 @@
    "at": "2026-12-28T08:50:00+09:00",
    "country": "日",
    "currency": "JPY",
-   "title": "日)鉱工業生産（速報値） 11月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "日本",
+   "title": "日)鉱工業生産【速報値】",
+   "rank": "×",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "JP-IPP",
+   "bg": null,
    "values": [
     {
-     "forecast": "5.1%",
-     "previous": "-0.9%",
-     "actual": ""
+     "forecast": "+1.4%",
+     "previous": "-1.4%"
+    },
+    {
+     "forecast": "+5.2%",
+     "previous": "-0.9%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+2.7pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "+2.7pips",
+   "mkCode": "JP-IPP"
   },
   {
-   "id": "2026-12-28-22:30-1",
+   "id": "2026-12-28-08:50-1",
+   "time": "08:50",
+   "at": "2026-12-28T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)小売業販売額",
+   "rank": "×",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": null,
+   "values": [
+    {
+     "forecast": "+2.5%",
+     "previous": "+3.6%"
+    }
+   ],
+   "children": [
+    {
+     "title": "百貨店・スーパー販売額",
+     "forecast": "-",
+     "previous": "+2.4%"
+    }
+   ],
+   "links": [],
+   "prevMove": "+2.7pips",
+   "mkCode": "JP-JRS"
+  },
+  {
+   "id": "2026-12-28-08:50-2",
+   "time": "08:50",
+   "at": "2026-12-28T08:50:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "flag": "日本",
+   "title": "日)日銀金融政策決定会合における主な意見の公表(12月17日・18日開催分)",
+   "rank": "◎",
+   "emphasis": 1,
+   "kind": "policy",
+   "bg": "orange",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-28-22:30-3",
    "time": "22:30",
    "at": "2026-12-28T22:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)卸売在庫（速報値） 11月 [前月比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)卸売在庫【速報値】",
+   "rank": "C",
+   "emphasis": 0,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-WSIP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "0.7%",
-     "previous": "1.0%",
-     "actual": ""
+     "forecast": "+0.7%",
+     "previous": "+0.9%"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": "+1.0pips"
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat41/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat1945/"
+    }
+   ],
+   "prevMove": "+1.0pips",
+   "mkCode": "US-WSIP"
+  },
+  {
+   "id": "2026-12-28-24:30-4",
+   "time": "24:30",
+   "at": "2026-12-29T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)ダラス連銀製造業活動指数",
+   "rank": "C",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "+5.3",
+     "previous": "+6.8"
+    }
+   ],
+   "children": [],
+   "links": []
+  },
+  {
+   "id": "2026-12-28-25:30-5",
+   "time": "25:30",
+   "at": "2026-12-29T01:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)2年債入札",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "auction",
+   "bg": "pink",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat232/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat231/"
+    }
+   ],
+   "memo": "690億ドル"
+  },
+  {
+   "id": "2026-12-28-27:00-6",
+   "time": "27:00",
+   "at": "2026-12-29T03:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)5年債入札",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "auction",
+   "bg": "pink",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat232/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat231/"
+    }
+   ],
+   "memo": "700億ドル"
+  },
+  {
+   "id": "2026-12-28-27:00-7",
+   "time": "27:00",
+   "at": "2026-12-29T03:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": null,
+   "title": "米)注目度の高い経済指標の発表はない",
+   "rank": null,
+   "emphasis": 2,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": ""
+    }
+   ],
+   "children": [],
+   "links": []
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-27T13:44:05.542Z"
 }

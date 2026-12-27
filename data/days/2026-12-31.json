@@ -1,8 +1,13 @@
 {
  "date": "2026-12-31",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261231.html",
+ "fetched": "2026-12-27T13:44:05.583Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "12月月末・四半期末・半期末・年末(本日12月31日が12月月末での最後の営業日)",
+  "日本の金融市場は休場",
+  "英国の金融市場は短縮取引",
+  "米国の債券市場は短縮取引(米国の株式市場は通常通り、先物市場は混在)"
  ],
  "events": [
   {
@@ -11,22 +16,22 @@
    "at": "2026-12-31T10:30:00+09:00",
    "country": "中",
    "currency": "CNY",
-   "title": "中)製造業PMI（購買担当者景気指数） 12月 [製造業PMI]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "中国",
+   "title": "中)製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-PMI",
+   "bg": null,
    "values": [
     {
-     "forecast": "49.2",
-     "previous": "49.4",
-     "actual": ""
+     "forecast": "49.3",
+     "previous": "49.4"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.1pips"
+   "prevMove": "-1.1pips",
+   "mkCode": "CN-PMI"
   },
   {
    "id": "2026-12-31-10:30-1",
@@ -34,22 +39,22 @@
    "at": "2026-12-31T10:30:00+09:00",
    "country": "中",
    "currency": "CNY",
-   "title": "中)サービス業PMI（購買担当者景気指数） 12月 [サービス業PMI（購買担当者指数）]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "中国",
+   "title": "中)非製造業PMI",
+   "rank": "○",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "CN-SPMI",
+   "bg": null,
    "values": [
     {
      "forecast": "49.7",
-     "previous": "49.7",
-     "actual": ""
+     "previous": "49.7"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "-1.1pips"
+   "prevMove": "-1.1pips",
+   "mkCode": "CN-SPMI"
   },
   {
    "id": "2026-12-31-22:30-2",
@@ -57,45 +62,53 @@
    "at": "2026-12-31T22:30:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)新規失業保険申請件数 12/13 - 12/19 [継続受給者数]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)新規失業保険申請件数",
+   "rank": "AA",
+   "emphasis": 2,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IC",
-   "values": [
-    {
-     "forecast": "",
-     "previous": "165.2万件",
-     "actual": ""
-    }
-   ],
-   "children": [],
-   "links": [],
-   "prevMove": "+8.4pips"
-  },
-  {
-   "id": "2026-12-31-22:30-3",
-   "time": "22:30",
-   "at": "2026-12-31T22:30:00+09:00",
-   "country": "米",
-   "currency": "USD",
-   "title": "米)新規失業保険申請件数 12/20 - 12/26",
-   "rank": null,
-   "mkImportance": 3,
-   "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-IC",
+   "bg": "pink",
    "values": [
     {
      "forecast": "19.0万件",
-     "previous": "18.1万件",
-     "actual": ""
+     "previous": "18.1万件"
     }
    ],
    "children": [],
-   "links": [],
-   "prevMove": ""
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat42/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat135/"
+    }
+   ],
+   "prevMove": "+8.4pips",
+   "mkCode": "US-IC"
+  },
+  {
+   "id": "2026-12-31-24:30-3",
+   "time": "24:30",
+   "at": "2027-01-01T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)週間天然ガス貯蔵量",
+   "rank": "B",
+   "emphasis": 0,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "-",
+     "previous": "-101"
+    }
+   ],
+   "children": [],
+   "links": []
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-27T13:44:05.583Z"
 }

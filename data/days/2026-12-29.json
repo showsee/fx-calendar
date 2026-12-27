@@ -1,8 +1,10 @@
 {
  "date": "2026-12-29",
- "source": "minkabu",
+ "source": "hitsujikai",
+ "sourceUrl": "https://kissfx.com/article/fxdays20261229.html",
+ "fetched": "2026-12-27T13:44:05.549Z",
  "notes": [
-  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+  "-"
  ],
  "events": [
   {
@@ -11,22 +13,80 @@
    "at": "2026-12-29T23:00:00+09:00",
    "country": "米",
    "currency": "USD",
-   "title": "米)S&Pケースシラー住宅価格（20都市） 10月 [前年比]",
-   "rank": null,
-   "mkImportance": 3,
+   "flag": "米国",
+   "title": "米)S＆P/ケース・シラー住宅価格指数",
+   "rank": "BB",
+   "emphasis": 1,
    "kind": "indicator",
-   "source": "minkabu",
-   "mkCode": "US-CSHP",
+   "bg": "pink",
    "values": [
     {
-     "forecast": "2.40%",
-     "previous": "2.56%",
-     "actual": ""
+     "forecast": "+0.05%",
+     "previous": "+0.13%"
+    },
+    {
+     "forecast": "+2.40%",
+     "previous": "+2.56%"
     }
    ],
    "children": [],
    "links": [],
-   "prevMove": "+3.7pips"
+   "labels": [
+    "前月比",
+    "前年比"
+   ],
+   "prevMove": "+3.7pips",
+   "mkCode": "US-CSHP"
+  },
+  {
+   "id": "2026-12-29-23:00-1",
+   "time": "23:00",
+   "at": "2026-12-29T23:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)住宅価格指数",
+   "rank": "BB",
+   "emphasis": 1,
+   "kind": "indicator",
+   "bg": "pink",
+   "values": [
+    {
+     "forecast": "+0.1%",
+     "previous": "±0.0%"
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+3.7pips",
+   "mkCode": "US-HPI"
+  },
+  {
+   "id": "2026-12-29-27:00-2",
+   "time": "27:00",
+   "at": "2026-12-30T03:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "flag": "米国",
+   "title": "米)7年債入札",
+   "rank": "A",
+   "emphasis": 1,
+   "kind": "auction",
+   "bg": "pink",
+   "values": [],
+   "children": [],
+   "links": [
+    {
+     "pair": "ユーロドル",
+     "url": "https://fxrec.com/cat232/"
+    },
+    {
+     "pair": "ドル円",
+     "url": "https://usdjpy.fxrec.com/cat231/"
+    }
+   ],
+   "memo": "440億ドル"
   }
- ]
+ ],
+ "resultsUpdated": "2026-12-27T13:44:05.550Z"
 }
