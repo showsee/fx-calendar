@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261228.html",
- "fetched": "2026-12-27T13:44:05.540Z",
+ "fetched": "2026-12-28T01:53:21.441Z",
  "notes": [
   "クリスマス翌日の振替で複数の国が休場(日本と米国は通常通り)",
   "週明け"
@@ -23,11 +23,13 @@
    "values": [
     {
      "forecast": "+1.4%",
-     "previous": "-1.4%"
+     "previous": "-1.4%",
+     "actual": "+0.2%"
     },
     {
      "forecast": "+5.2%",
-     "previous": "-0.9%"
+     "previous": "-0.9%",
+     "actual": "+4.8%"
     }
    ],
    "children": [],
@@ -54,14 +56,16 @@
    "values": [
     {
      "forecast": "+2.5%",
-     "previous": "+3.6%"
+     "previous": "+3.6%",
+     "actual": "2.2%"
     }
    ],
    "children": [
     {
      "title": "百貨店・スーパー販売額",
      "forecast": "-",
-     "previous": "+2.4%"
+     "previous": "+2.4%",
+     "actual": "-1.0%"
     }
    ],
    "links": [],
@@ -216,5 +220,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-27T13:44:05.542Z"
+ "resultsUpdated": "2026-12-28T01:53:21.443Z"
 }
