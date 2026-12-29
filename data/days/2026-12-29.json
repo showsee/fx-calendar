@@ -26,7 +26,8 @@
     },
     {
      "forecast": "+2.40%",
-     "previous": "+2.56%"
+     "previous": "+2.56%",
+     "actual": "2.45%"
     }
    ],
    "children": [],
@@ -53,7 +54,8 @@
    "values": [
     {
      "forecast": "+0.1%",
-     "previous": "±0.0%"
+     "previous": "±0.0%",
+     "actual": "-0.6%"
     }
    ],
    "children": [],
@@ -88,5 +90,5 @@
    "memo": "440億ドル"
   }
  ],
- "resultsUpdated": "2026-12-29T04:05:43.371Z"
+ "resultsUpdated": "2026-12-29T18:59:59.017Z"
 }
