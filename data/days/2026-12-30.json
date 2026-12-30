@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261230.html",
- "fetched": "2026-12-30T02:22:13.725Z",
+ "fetched": "2026-12-30T14:35:02.769Z",
  "notes": [
   "12月月末間近(月末・四半期末・半期末・年末)"
  ],
@@ -22,11 +22,13 @@
    "values": [
     {
      "forecast": "-0.1%",
-     "previous": "-0.2%"
+     "previous": "-0.2%",
+     "actual": "-0.4%"
     },
     {
      "forecast": "+0.3%",
-     "previous": "±0.0%"
+     "previous": "±0.0%",
+     "actual": "-0.1%"
     }
    ],
    "children": [],
@@ -156,5 +158,5 @@
    "mkCode": "US-MIN"
   }
  ],
- "resultsUpdated": "2026-12-30T02:22:13.727Z"
+ "resultsUpdated": "2026-12-30T14:35:02.771Z"
 }
