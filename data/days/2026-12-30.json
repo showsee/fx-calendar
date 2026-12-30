@@ -76,7 +76,8 @@
    "values": [
     {
      "forecast": "56.0",
-     "previous": "57.4"
+     "previous": "57.4",
+     "actual": "53.9"
     }
    ],
    "children": [],
@@ -108,7 +109,8 @@
    "values": [
     {
      "forecast": "52.5万バレル",
-     "previous": "+82.8万"
+     "previous": "+82.8万",
+     "actual": "496.0万バレル"
     }
    ],
    "children": [],
@@ -158,5 +160,5 @@
    "mkCode": "US-MIN"
   }
  ],
- "resultsUpdated": "2026-12-30T14:35:02.771Z"
+ "resultsUpdated": "2026-12-30T23:38:04.322Z"
 }
