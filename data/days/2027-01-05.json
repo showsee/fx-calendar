@@ -1,0 +1,101 @@
+{
+ "date": "2027-01-05",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2027-01-05-22:00-0",
+   "time": "22:00",
+   "at": "2027-01-05T22:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "title": "独)消費者物価指数（速報） 12月 [前月比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "DE-CPIP",
+   "values": [
+    {
+     "forecast": "0.3%",
+     "previous": "-0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.1pips"
+  },
+  {
+   "id": "2027-01-05-22:00-1",
+   "time": "22:00",
+   "at": "2027-01-05T22:00:00+09:00",
+   "country": "独",
+   "currency": "EUR",
+   "title": "独)消費者物価指数（速報） 12月 [前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "DE-CPIP",
+   "values": [
+    {
+     "forecast": "2.9%",
+     "previous": "2.6%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+0.1pips"
+  },
+  {
+   "id": "2027-01-05-24:00-2",
+   "time": "24:00",
+   "at": "2027-01-06T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)JOLTS求人件数 11月",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-JJC",
+   "values": [
+    {
+     "forecast": "765.0万人",
+     "previous": "773.9万人",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+18.9pips"
+  },
+  {
+   "id": "2027-01-05-24:00-3",
+   "time": "24:00",
+   "at": "2027-01-06T00:00:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)ISM製造業景気指数 12月",
+   "rank": null,
+   "mkImportance": 5,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-NAPM",
+   "values": [
+    {
+     "forecast": "55.1",
+     "previous": "55.4",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+18.9pips"
+  }
+ ]
+}
