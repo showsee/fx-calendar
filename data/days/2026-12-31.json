@@ -2,7 +2,7 @@
  "date": "2026-12-31",
  "source": "hitsujikai",
  "sourceUrl": "https://kissfx.com/article/fxdays20261231.html",
- "fetched": "2026-12-31T02:05:15.330Z",
+ "fetched": "2026-12-31T14:46:02.577Z",
  "notes": [
   "12月月末・四半期末・半期末・年末",
   "日本の金融市場は休場",
@@ -74,7 +74,8 @@
    "values": [
     {
      "forecast": "19.0万件",
-     "previous": "18.1万件"
+     "previous": "18.1万件",
+     "actual": "18.8万件"
     }
    ],
    "children": [],
@@ -113,5 +114,5 @@
    "links": []
   }
  ],
- "resultsUpdated": "2026-12-31T02:05:15.331Z"
+ "resultsUpdated": "2026-12-31T14:46:02.578Z"
 }
