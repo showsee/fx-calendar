@@ -1,0 +1,331 @@
+{
+ "date": "2027-01-06",
+ "source": "minkabu",
+ "notes": [
+  "羊飼いのランクは未取得(みんかぶの重要度★3以上を表示)"
+ ],
+ "events": [
+  {
+   "id": "2027-01-06-09:30-0",
+   "time": "09:30",
+   "at": "2027-01-06T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)消費者物価指数 11月 [前年比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-CPIM",
+   "values": [
+    {
+     "forecast": "4.5%",
+     "previous": "4.9%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2027-01-06-09:30-1",
+   "time": "09:30",
+   "at": "2027-01-06T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)消費者物価指数 11月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-CPIM",
+   "values": [
+    {
+     "forecast": "-0.6%",
+     "previous": "0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2027-01-06-09:30-2",
+   "time": "09:30",
+   "at": "2027-01-06T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)消費者物価指数 11月 [トリム平均・前年比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-CPIM",
+   "values": [
+    {
+     "forecast": "3.8%",
+     "previous": "3.8%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2027-01-06-09:30-3",
+   "time": "09:30",
+   "at": "2027-01-06T09:30:00+09:00",
+   "country": "豪",
+   "currency": "AUD",
+   "title": "豪)消費者物価指数 11月 [トリム平均・前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "AU-CPIM",
+   "values": [
+    {
+     "forecast": "0.3%",
+     "previous": "0.5%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-3.0pips"
+  },
+  {
+   "id": "2027-01-06-10:45-4",
+   "time": "10:45",
+   "at": "2027-01-06T10:45:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)RatingDogPMI（購買担当者景気指数） 12月 [RatingDogコンポジットPMI（購買担当者指数）]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-CCPMI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "52.3",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.1pips"
+  },
+  {
+   "id": "2027-01-06-10:45-5",
+   "time": "10:45",
+   "at": "2027-01-06T10:45:00+09:00",
+   "country": "中",
+   "currency": "CNY",
+   "title": "中)RatingDogPMI（購買担当者景気指数） 12月 [RatingDogサービス業PMI]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "CN-CCPMI",
+   "values": [
+    {
+     "forecast": "51.1",
+     "previous": "51.4",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-4.1pips"
+  },
+  {
+   "id": "2027-01-06-14:00-6",
+   "time": "14:00",
+   "at": "2027-01-06T14:00:00+09:00",
+   "country": "日",
+   "currency": "JPY",
+   "title": "日)消費者態度指数 12月",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "JP-CAI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "34.5",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+8.8pips"
+  },
+  {
+   "id": "2027-01-06-19:00-7",
+   "time": "19:00",
+   "at": "2027-01-06T19:00:00+09:00",
+   "country": "欧",
+   "currency": "EUR",
+   "title": "欧)消費者物価指数（HICP・概算値速報） 12月 [コア・前年比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "EU-ECPIA",
+   "values": [
+    {
+     "forecast": "2.5%",
+     "previous": "2.4%",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "-2.3pips"
+  },
+  {
+   "id": "2027-01-06-22:15-8",
+   "time": "22:15",
+   "at": "2027-01-06T22:15:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)ADP雇用者数 12月 [前月比]",
+   "rank": null,
+   "mkImportance": 4,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-ADP",
+   "values": [
+    {
+     "forecast": "4.0万人",
+     "previous": "7.6万人",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+12.2pips"
+  },
+  {
+   "id": "2027-01-06-23:45-9",
+   "time": "23:45",
+   "at": "2027-01-06T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・確報値） 12月 [非製造業PMI・確報値]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIR",
+   "values": [
+    {
+     "forecast": "51.7",
+     "previous": "51.7",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.4pips"
+  },
+  {
+   "id": "2027-01-06-23:45-10",
+   "time": "23:45",
+   "at": "2027-01-06T23:45:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)PMI（購買担当者景気指数・確報値） 12月 [コンポジットPMI・確報値]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-PMIR",
+   "values": [
+    {
+     "forecast": "51.3",
+     "previous": "51.3",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": "+4.4pips"
+  },
+  {
+   "id": "2027-01-06-24:30-11",
+   "time": "24:30",
+   "at": "2027-01-07T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/26 - 01/01 [原油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": ""
+  },
+  {
+   "id": "2027-01-06-24:30-12",
+   "time": "24:30",
+   "at": "2027-01-07T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/26 - 01/01 [ガソリン在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": ""
+  },
+  {
+   "id": "2027-01-06-24:30-13",
+   "time": "24:30",
+   "at": "2027-01-07T00:30:00+09:00",
+   "country": "米",
+   "currency": "USD",
+   "title": "米)週間石油在庫統計 12/26 - 01/01 [留出油在庫・前週比]",
+   "rank": null,
+   "mkImportance": 3,
+   "kind": "indicator",
+   "source": "minkabu",
+   "mkCode": "US-COI",
+   "values": [
+    {
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "children": [],
+   "links": [],
+   "prevMove": ""
+  }
+ ]
+}
